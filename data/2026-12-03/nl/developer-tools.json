@@ -1,0 +1,1611 @@
+{
+  "collected_at": "2026-12-03T00:13:27.967314+09:00",
+  "date": "2026-12-03",
+  "country": "nl",
+  "chart": "top-free",
+  "category": "developer-tools",
+  "genre_id": 6026,
+  "count": 100,
+  "apps": [
+    {
+      "rank": 1,
+      "id": "899247664",
+      "name": "TestFlight",
+      "developer": "Apple",
+      "url": "https://apps.apple.com/nl/app/testflight/id899247664?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/ed/fb/b3edfb91-3ac2-080e-f4a1-49b5f93c7f31/AppIcon-0-1x_U007epad-0-1-0-P3-85-220-0.png/100x100bb.png",
+      "release_date": "2014-09-09",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "1477376905",
+      "name": "GitHub",
+      "developer": "GitHub",
+      "url": "https://apps.apple.com/nl/app/github/id1477376905?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/f1/e8/72f1e84f-6be8-b7d8-907e-66884841a5a5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2020-03-17",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "640199958",
+      "name": "Apple Developer",
+      "developer": "Apple",
+      "url": "https://apps.apple.com/nl/app/apple-developer/id640199958?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6e/9e/97/6e9e9778-c735-0266-6509-29df35babf56/AppIcon-Release-0-1x_U007epad-0-0-0-1-0-sRGB-85-220-0.png/100x100bb.png",
+      "release_date": "2013-06-03",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "982107779",
+      "name": "Expo Go",
+      "developer": "Nametag",
+      "url": "https://apps.apple.com/nl/app/expo-go/id982107779?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e9/46/e6/e946e61e-5db2-1a71-8d8f-739d3dee3f6a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2015-08-17",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "1405459188",
+      "name": "Scriptable",
+      "developer": "Simon B. Støvring",
+      "url": "https://apps.apple.com/nl/app/scriptable/id1405459188?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/77/c8/0677c844-fccd-98d8-dabd-8606bcdcef56/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2018-09-21",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "6755608044",
+      "name": "LocalDevVPN",
+      "developer": "Coxson Engineering LLC",
+      "url": "https://apps.apple.com/nl/app/localdevvpn/id6755608044?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/0c/c0/f90cc0a7-6cf8-902c-11ce-5e5fa4ea2731/AppIcon-0-1x_U007epad-0-1-85-220-0.png/100x100bb.png",
+      "release_date": "2025-12-04",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "1234793120",
+      "name": "App Store Connect",
+      "developer": "Apple",
+      "url": "https://apps.apple.com/nl/app/app-store-connect/id1234793120?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/f6/43/14f643e8-3973-1508-106d-43992797e6b2/AppIcon-0-1x_U007epad-0-0-0-1-0-0-P3-85-220-0.png/100x100bb.png",
+      "release_date": "2018-06-13",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "6787819824",
+      "name": "T3 Code - Remote Claude & more",
+      "developer": "T3 Tools, Inc.",
+      "url": "https://apps.apple.com/nl/app/t3-code-remote-claude-more/id6787819824?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/16/9b/0e169be0-19d4-72ae-18fc-cc5d175a0ad2/app-icon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-07-29",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "549039908",
+      "name": "Termius - Modern SSH Client",
+      "developer": "Termius Corporation",
+      "url": "https://apps.apple.com/nl/app/termius-modern-ssh-client/id549039908?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bb/e5/c8/bbe5c87b-75ed-328d-c7e8-8abc66ada9da/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
+      "release_date": "2012-08-07",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "6788226734",
+      "name": "OpenCode",
+      "developer": "Anomaly Innovations, Inc.",
+      "url": "https://apps.apple.com/nl/app/opencode/id6788226734?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/ff/a8/1cffa864-bb85-16cd-798e-c11ee4518fba/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2026-11-28",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "id": "6767085653",
+      "name": "Grok Build",
+      "developer": "X Corp.",
+      "url": "https://apps.apple.com/nl/app/grok-build/id6767085653?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/82/76/45827618-dbe8-3fa9-3ded-7ee7785384b4/AppIcon-Light-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2026-06-29",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "id": "1473805438",
+      "name": "a-Shell",
+      "developer": "Nicolas Holzschuch",
+      "url": "https://apps.apple.com/nl/app/a-shell/id1473805438?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/8a/7d/de8a7d5c-73de-7f64-c64b-2f28844c239f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2019-10-25",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "id": "6766130217",
+      "name": "Orca IDE",
+      "developer": "Lovecast LLC",
+      "url": "https://apps.apple.com/nl/app/orca-ide/id6766130217?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/a1/af/0aa1af6f-9b53-7759-6e09-8d9775b11978/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-05-08",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "id": "6828898364",
+      "name": "Herdr",
+      "developer": "Herdr, Inc.",
+      "url": "https://apps.apple.com/nl/app/herdr/id6828898364?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/45/ef/91/45ef9147-1056-29f9-dc14-554a78cbb282/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-11-06",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "id": "6813649254",
+      "name": "Rex by Superlogical",
+      "developer": "Superlogical",
+      "url": "https://apps.apple.com/nl/app/rex-by-superlogical/id6813649254?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/28/0e/e7/280ee79b-67d1-7160-ccfb-31f21fcfac18/App_Icon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/100x100bb.png",
+      "release_date": "2026-11-25",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "id": "1602054864",
+      "name": "O-KAM Pro",
+      "developer": "Shenzhen VeePai IoT Intelligent Technology LLC",
+      "url": "https://apps.apple.com/nl/app/o-kam-pro/id1602054864?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/0e/28/ad0e2814-156c-9266-db4b-068fbd029c4a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2022-01-06",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "id": "6756368191",
+      "name": "JetBrains Air",
+      "developer": "JetBrains",
+      "url": "https://apps.apple.com/nl/app/jetbrains-air/id6756368191?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/b8/ee/c7b8eeb6-d0ea-4cb3-b03d-dfc74d22e750/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2026-11-06",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "id": "6504506653",
+      "name": "Sekai: Create · Remix · Play",
+      "developer": "Sekai",
+      "url": "https://apps.apple.com/nl/app/sekai-create-remix-play/id6504506653?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2b/37/ad/2b37adb0-3fdb-c9ca-9f69-d483f3697c3e/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2024-06-21",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "id": "6740740427",
+      "name": "Rev for Vercel",
+      "developer": "FarFetched",
+      "url": "https://apps.apple.com/nl/app/rev-for-vercel/id6740740427?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/07/12/1d071270-cb40-f54c-f1a0-0ed58e7bdfa5/icon-ios-0-0-1x_U007epad-0-1-P3-85-220.png/100x100bb.png",
+      "release_date": "2025-02-20",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "id": "1463298887",
+      "name": "Userscripts",
+      "developer": "Justin Wasack",
+      "url": "https://apps.apple.com/nl/app/userscripts/id1463298887?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/be/20/47be20a2-fedd-cf0b-3a35-476ae727ae01/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2019-05-14",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "id": "1543537943",
+      "name": "a-Shell mini",
+      "developer": "Nicolas Holzschuch",
+      "url": "https://apps.apple.com/nl/app/a-shell-mini/id1543537943?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/17/ec/6817ec5b-1655-861f-2f0d-73d83c97e9d4/AppIcon-mini-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2020-12-09",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "id": "6742102359",
+      "name": "Dashify for Netlify.com",
+      "developer": "FarFetched",
+      "url": "https://apps.apple.com/nl/app/dashify-for-netlify-com/id6742102359?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3d/05/e1/3d05e165-39d8-cda9-e9e5-97ba6dc52f3e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2025-02-23",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "id": "6808416358",
+      "name": "Freebuff: AI Coding Agent",
+      "developer": "Freebuff, Inc.",
+      "url": "https://apps.apple.com/nl/app/freebuff-ai-coding-agent/id6808416358?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/e5/5e/80e55ee8-114b-efca-bacf-d81f86be43b0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-11-06",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "id": "1614022293",
+      "name": "Replit: Vibe Code with AI Fast",
+      "developer": "Replit",
+      "url": "https://apps.apple.com/nl/app/replit-vibe-code-with-ai-fast/id1614022293?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/58/97/a75897a8-0a36-ab85-e903-749600bdbcb3/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2022-10-18",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "id": "1606772645",
+      "name": "Google Play Console",
+      "developer": "Google",
+      "url": "https://apps.apple.com/nl/app/google-play-console/id1606772645?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/f0/35/9ef035e6-3a2e-494f-42b7-b9d3619202a4/logo_play_console_color-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220-0.png/100x100bb.png",
+      "release_date": "2024-08-27",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 26,
+      "id": "6755794662",
+      "name": "rootshell: Local Terminal, SSH",
+      "developer": "Rootshell LLC",
+      "url": "https://apps.apple.com/nl/app/rootshell-local-terminal-ssh/id6755794662?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/e6/9a/71e69a81-eee5-a79e-d5e3-405d9d1a8fd7/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2026-04-20",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "id": "1548193893",
+      "name": "Runestone Text Editor",
+      "developer": "Simon B. Støvring",
+      "url": "https://apps.apple.com/nl/app/runestone-text-editor/id1548193893?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/44/53/0b445391-d21f-c199-37aa-065d81ec0b3b/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2022-05-05",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "id": "6790977764",
+      "name": "Hermes Conduit",
+      "developer": "Long Cheung Ho",
+      "url": "https://apps.apple.com/nl/app/hermes-conduit/id6790977764?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/6a/33/fd6a33e6-d40e-51f0-c2ce-60a876b8fae7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2026-08-08",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 29,
+      "id": "6444399635",
+      "name": "Python Coding Editor & IDE App",
+      "developer": "Cloudbit d.o.o.",
+      "url": "https://apps.apple.com/nl/app/python-coding-editor-ide-app/id6444399635?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/db/ed/62dbed0a-8e0d-fa6d-8b6c-6606c2cd7b27/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2022-11-16",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 30,
+      "id": "6757588699",
+      "name": "Slimme chatbot & AI-assistent",
+      "developer": "Miczon LLC",
+      "url": "https://apps.apple.com/nl/app/slimme-chatbot-ai-assistent/id6757588699?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8b/0c/95/8b0c95c3-b10d-7608-a20d-90dc123587df/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2026-02-04",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 31,
+      "id": "6757406313",
+      "name": "OpenCode Mobile App",
+      "developer": "Rodrigo Mendoza",
+      "url": "https://apps.apple.com/nl/app/opencode-mobile-app/id6757406313?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/0c/70/cd0c7092-e4fe-f132-f1c8-8c2765db50fd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-01-26",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 32,
+      "id": "6768007081",
+      "name": "SUPAADMIN for Supabase",
+      "developer": "Sarfraz Ali Shaher Syed",
+      "url": "https://apps.apple.com/nl/app/supaadmin-for-supabase/id6768007081?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/65/33/f9/6533f9e2-6130-d788-371a-02888e156612/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-05-27",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 33,
+      "id": "1509085044",
+      "name": "Bluetooth Inspector",
+      "developer": "George Garside",
+      "url": "https://apps.apple.com/nl/app/bluetooth-inspector/id1509085044?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/a1/04/a1a10441-cdd5-88d6-b703-5caf3d9b7474/App_Icon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2020-05-02",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 34,
+      "id": "6478240412",
+      "name": "Rootly",
+      "developer": "Rootly Inc.",
+      "url": "https://apps.apple.com/nl/app/rootly/id6478240412?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/f7/83/b5f78308-e53c-b190-cdc3-70c397d03da7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2024-03-27",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 35,
+      "id": "6767006319",
+      "name": "Hermex",
+      "developer": "Uzair Ansar",
+      "url": "https://apps.apple.com/nl/app/hermex/id6767006319?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/d3/5e/05d35e11-a0c1-cacd-0f4a-f00f57f7c72b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2026-06-02",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 36,
+      "id": "1436902243",
+      "name": "iSH Shell",
+      "developer": "Theodore Dubois",
+      "url": "https://apps.apple.com/nl/app/ish-shell/id1436902243?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/7a/78/e3/7a78e31a-10c7-f56e-822d-c1edf05d66e2/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+      "release_date": "2020-10-22",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 37,
+      "id": "6748314140",
+      "name": "Proxmox VE Companion",
+      "developer": "Proxmox Server Solutions GmbH",
+      "url": "https://apps.apple.com/nl/app/proxmox-ve-companion/id6748314140?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/bd/85/23bd8541-8ba0-fec7-e3e4-81c102288dbe/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2025-12-30",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 38,
+      "id": "1634425878",
+      "name": "MyMQTT",
+      "developer": "Holzleitner Software GmbH",
+      "url": "https://apps.apple.com/nl/app/mymqtt/id1634425878?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/5c/73/cc5c7334-2221-c829-4154-911ddde1e91c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2022-08-19",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 39,
+      "id": "6832586144",
+      "name": "Glance SSH",
+      "developer": "Chris Russell",
+      "url": "https://apps.apple.com/nl/app/glance-ssh/id6832586144?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/f8/31/9ff831e1-f84d-8f42-1e33-17979e723e38/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-11-23",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 40,
+      "id": "1578710731",
+      "name": "Wifi Analyzer: Network Scanner",
+      "developer": "Muhammet Yalcın Ozdemir Halil Ibrahim Karahan Mustafa Ayten Kupertino Bilisim Yazılım K.S",
+      "url": "https://apps.apple.com/nl/app/wifi-analyzer-network-scanner/id1578710731?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/47/f7/1047f713-039d-7318-fa6a-d5bb8dcf58aa/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2022-07-22",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 41,
+      "id": "6469385251",
+      "name": "Xogot: Godot op iPad & iPhone",
+      "developer": "Xibbon, Inc",
+      "url": "https://apps.apple.com/nl/app/xogot-godot-op-ipad-iphone/id6469385251?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/08/a5/be/08a5bedf-8bc9-1066-1177-dc96ccc6e0ce/Xogot-0-0-1x_U007epad-0-0-0-1-0-sRGB-0-85-220.png/100x100bb.png",
+      "release_date": "2025-05-05",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 42,
+      "id": "1663675754",
+      "name": "GDevelop - Create & Play Games",
+      "developer": "GDEVELOP FRANCE",
+      "url": "https://apps.apple.com/nl/app/gdevelop-create-play-games/id1663675754?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/6d/9d/226d9d62-7a27-9605-824c-16f37750e2f3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2023-04-10",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 43,
+      "id": "6764463488",
+      "name": "Codex Relay - Remote Codex App",
+      "developer": "Kang Sungyu",
+      "url": "https://apps.apple.com/nl/app/codex-relay-remote-codex-app/id6764463488?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d0/c1/3d/d0c13d85-3ab9-640e-4dd0-b18f4e27a513/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-05-11",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 44,
+      "id": "6753083462",
+      "name": "Power Apps Mobile Preview",
+      "developer": "Microsoft Corporation",
+      "url": "https://apps.apple.com/nl/app/power-apps-mobile-preview/id6753083462?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/0b/d7/9d0bd7a6-a01a-513b-0fa0-35d5153849da/AppIcon-1x_U007epad-0-1-85-220-0.png/100x100bb.png",
+      "release_date": "2026-06-23",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 45,
+      "id": "6475089549",
+      "name": "Matter Utilities",
+      "developer": "DIGITAL FORTRESS COMPANY LIMITED",
+      "url": "https://apps.apple.com/nl/app/matter-utilities/id6475089549?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/1c/49/c91c490e-5a43-2024-956e-09ffea10ee6f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2024-01-11",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 46,
+      "id": "6755712493",
+      "name": "Railway",
+      "developer": "RailwayApp",
+      "url": "https://apps.apple.com/nl/app/railway/id6755712493?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/47/63/1c4763ce-b866-a6f6-5d89-b388bf3c4f22/ios-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-06-14",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 47,
+      "id": "6760646021",
+      "name": "NFC Lezer & Schrijver Tool",
+      "developer": "裕涛 兰",
+      "url": "https://apps.apple.com/nl/app/nfc-lezer-schrijver-tool/id6760646021?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/0a/70/1c0a70b0-6d93-cbdf-af81-670733e27158/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2026-03-24",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 48,
+      "id": "1447489375",
+      "name": "Koder Code Editor",
+      "developer": "Reny Mustika",
+      "url": "https://apps.apple.com/nl/app/koder-code-editor/id1447489375?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/eb/1c/a1/eb1ca1c1-be59-166e-4c27-a9823613128a/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+      "release_date": "2018-12-22",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 49,
+      "id": "6748534773",
+      "name": "Supanator: Supabase Manager",
+      "developer": "Layton Labs AB",
+      "url": "https://apps.apple.com/nl/app/supanator-supabase-manager/id6748534773?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/56/04/34560441-d7ae-0887-8359-6b0d4b512307/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2025-07-30",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 50,
+      "id": "6446004887",
+      "name": "Uptime Kuma Manager",
+      "developer": "Peng Lyu",
+      "url": "https://apps.apple.com/nl/app/uptime-kuma-manager/id6446004887?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/d4/a5/0fd4a5d9-4c57-d912-6f3a-31e7cb3e0e74/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2023-03-02",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 51,
+      "id": "6445965368",
+      "name": "All Quiet",
+      "developer": "All Quiet GmbH",
+      "url": "https://apps.apple.com/nl/app/all-quiet/id6445965368?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/8c/ea/f58cea93-03c3-7a2b-9a8c-b7ff1d77885e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2023-03-16",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 52,
+      "id": "6794432532",
+      "name": "Temp Number | Receive SMS",
+      "developer": "Yarden Mitrani",
+      "url": "https://apps.apple.com/nl/app/temp-number-receive-sms/id6794432532?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/e7/d5/d9e7d557-3d27-f4d3-8063-2f358c255917/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-08-16",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 53,
+      "id": "6748571505",
+      "name": "Happy: Codex & Claude Code App",
+      "developer": "Bulka, LLC",
+      "url": "https://apps.apple.com/nl/app/happy-codex-claude-code-app/id6748571505?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/60/4e/3e604e57-791f-97bc-81c9-7c200478a6a8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2025-07-21",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 54,
+      "id": "6754570005",
+      "name": "N8N Automations — Nathan",
+      "developer": "FarFetched",
+      "url": "https://apps.apple.com/nl/app/n8n-automations-nathan/id6754570005?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/97/2d/ec972dfd-7edd-7131-649b-e24c137269c5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2025-10-29",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 55,
+      "id": "6770114399",
+      "name": "OnDevice: Local AI Studio",
+      "developer": "MESUT CAN YAGCI",
+      "url": "https://apps.apple.com/nl/app/ondevice-local-ai-studio/id6770114399?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/0a/26/b50a263a-00aa-8382-7146-602afa533437/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-05-20",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 56,
+      "id": "1049254261",
+      "name": "Textastic Code Editor",
+      "developer": "Alexander Blach",
+      "url": "https://apps.apple.com/nl/app/textastic-code-editor/id1049254261?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/e0/bb/38e0bb28-0527-6980-c6ce-16279645b7f3/Textastic_App_Icon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2016-03-12",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 57,
+      "id": "1450994949",
+      "name": "Carnets - Jupyter",
+      "developer": "Nicolas Holzschuch",
+      "url": "https://apps.apple.com/nl/app/carnets-jupyter/id1450994949?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/88/10/2f881074-a792-07a7-3be7-0613e1babe5f/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/100x100bb.png",
+      "release_date": "2019-04-17",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 58,
+      "id": "6770260745",
+      "name": "AI App Builder Architect",
+      "developer": "Beniamin Bar Chad",
+      "url": "https://apps.apple.com/nl/app/ai-app-builder-architect/id6770260745?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/cb/5f/3ecb5f12-1416-96d6-e3bf-5c256b457976/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "release_date": "2026-05-19",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 59,
+      "id": "1667492380",
+      "name": "Appboard: App Store-rankings",
+      "developer": "Dongchan Son",
+      "url": "https://apps.apple.com/nl/app/appboard-app-store-rankings/id1667492380?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/8f/f4/958ff4ce-d533-6455-b655-335195f271a4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2023-04-14",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 60,
+      "id": "6828098828",
+      "name": "Kiro Enterprise",
+      "developer": "AMZN Mobile LLC",
+      "url": "https://apps.apple.com/nl/app/kiro-enterprise/id6828098828?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/e6/82/b8e682c5-a0ba-204f-c141-208d971811db/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2026-11-19",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 61,
+      "id": "6756567304",
+      "name": "FieldBuddy Go",
+      "developer": "FieldBuddy",
+      "url": "https://apps.apple.com/nl/app/fieldbuddy-go/id6756567304?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/3a/da/b13ada45-1664-4456-6f6a-c57842f4c424/appicon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "release_date": "2026-02-26",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 62,
+      "id": "6742807404",
+      "name": "Makkie SSH",
+      "developer": "Argsment Limited",
+      "url": "https://apps.apple.com/nl/app/makkie-ssh/id6742807404?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/dc/62/f2dc6215-0cf7-dd6a-e898-3dcbd59dee46/AppIcon-0-0-1x_U007epad-0-0-0-1-0-P3-85-220.png/100x100bb.png",
+      "release_date": "2025-03-10",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 63,
+      "id": "6754067458",
+      "name": "Boya OS",
+      "developer": "Shenzhen Perfect Acoustic Technology Co., LTD",
+      "url": "https://apps.apple.com/nl/app/boya-os/id6754067458?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/27/8b/c6278bce-1b48-660e-1c45-efba85a3f80e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2025-10-30",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 64,
+      "id": "6757701908",
+      "name": "Claude Code Notifier Companion",
+      "developer": "TouchTap",
+      "url": "https://apps.apple.com/nl/app/claude-code-notifier-companion/id6757701908?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/20/91/df2091d7-7110-ed21-87ea-94de50eb7df0/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2026-01-28",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 65,
+      "id": "1522870046",
+      "name": "Device Monitor²",
+      "developer": "Fast-Devs Project",
+      "url": "https://apps.apple.com/nl/app/device-monitor/id1522870046?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/63/3c/b8633c20-ce0c-23cc-283a-b4ffd424d2b4/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2021-01-16",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 66,
+      "id": "6813191168",
+      "name": "Termphin: SSH-client & SFTP",
+      "developer": "Mikolaj Badyl",
+      "url": "https://apps.apple.com/nl/app/termphin-ssh-client-sftp/id6813191168?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/c8/70/97c87031-60fe-3b84-9ed4-a6e5a48a6f28/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "release_date": "2026-10-31",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 67,
+      "id": "6741714545",
+      "name": "Netli.fyi: Netlify Client",
+      "developer": "Fenrir Digital",
+      "url": "https://apps.apple.com/nl/app/netli-fyi-netlify-client/id6741714545?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/7c/6d/c07c6df9-7016-6cb5-2489-8b8273c4bf64/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-02-09",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 68,
+      "id": "6759854768",
+      "name": "Advanced IP Scanner",
+      "developer": "Chun Yu Leung",
+      "url": "https://apps.apple.com/nl/app/advanced-ip-scanner/id6759854768?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/a3/12/56a31263-6086-940d-2690-172fb29ef6fa/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "release_date": "2026-03-11",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 69,
+      "id": "1584825745",
+      "name": "Web Inspector",
+      "developer": "And a Dinosaur",
+      "url": "https://apps.apple.com/nl/app/web-inspector/id1584825745?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/c1/f6/d2c1f6e0-ca8b-47cf-b7af-4fbfd9cd216e/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2021-09-16",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 70,
+      "id": "6745097949",
+      "name": "v0",
+      "developer": "Vercel, Inc",
+      "url": "https://apps.apple.com/nl/app/v0/id6745097949?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/26/49/c12649ee-3a31-a47b-fdbd-4d83103e1a2b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2025-10-23",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 71,
+      "id": "6743181258",
+      "name": "Cloudflare Remote",
+      "developer": "Emre Keles",
+      "url": "https://apps.apple.com/nl/app/cloudflare-remote/id6743181258?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/55/50/f2/5550f2ee-1a1f-da72-9c59-93d844d0ac44/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "release_date": "2025-03-20",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 72,
+      "id": "1557051662",
+      "name": "Stray Scanner",
+      "developer": "Kenneth Blomqvist",
+      "url": "https://apps.apple.com/nl/app/stray-scanner/id1557051662?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/e9/fd/d4e9fd32-5b8a-364f-1be8-b378fe32c352/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2021-03-10",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 73,
+      "id": "6738843992",
+      "name": "Haptics Touch: Vibration Test",
+      "developer": "Keyhan Mortezaeifar",
+      "url": "https://apps.apple.com/nl/app/haptics-touch-vibration-test/id6738843992?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/4c/fc/6c4cfca6-24d0-44e6-e880-abf08bfdae24/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2024-12-13",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 74,
+      "id": "6761880276",
+      "name": "Swift Compiler : SwiftPad IDE",
+      "developer": "Devashy Rangpariya",
+      "url": "https://apps.apple.com/nl/app/swift-compiler-swiftpad-ide/id6761880276?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/5c/68/775c68f9-c1b5-1f39-cd38-1eeeb987a728/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-05-04",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 75,
+      "id": "896694807",
+      "name": "Git client - Working Copy",
+      "developer": "Anders Borum",
+      "url": "https://apps.apple.com/nl/app/git-client-working-copy/id896694807?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/c6/51/50c6514d-a4c4-9dcc-8f21-f83bb972a095/Regular-Icon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2014-11-08",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 76,
+      "id": "6759843639",
+      "name": "Forji",
+      "developer": "Stefan Hausotte",
+      "url": "https://apps.apple.com/nl/app/forji/id6759843639?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/55/9a/71559aa3-bce8-46ac-238e-3de5bdca5357/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-03-08",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 77,
+      "id": "6477760956",
+      "name": "Instatus",
+      "developer": "Instatus",
+      "url": "https://apps.apple.com/nl/app/instatus/id6477760956?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/23/99/4223992e-ab9c-f23f-4967-3e27c2adfac5/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2025-02-06",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 78,
+      "id": "6824664162",
+      "name": "Ovis: Coding Agent Remote",
+      "developer": "상우 하",
+      "url": "https://apps.apple.com/nl/app/ovis-coding-agent-remote/id6824664162?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/13/26/a0132667-b841-98b3-b9ed-97054d5ecbb5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-11-14",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 79,
+      "id": "6759552936",
+      "name": "AI App Builder - FlutterPilot",
+      "developer": "Abrar Malekji",
+      "url": "https://apps.apple.com/nl/app/ai-app-builder-flutterpilot/id6759552936?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/0f/f6/c90ff629-0dcb-82d3-0ec7-03d602c5cb0e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "release_date": "2026-03-15",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 80,
+      "id": "6758524600",
+      "name": "Html editor: html viewer",
+      "developer": "Sasikumar Chhotelal Das",
+      "url": "https://apps.apple.com/nl/app/html-editor-html-viewer/id6758524600?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/99/fd/d999fdf3-4ce5-03a7-879c-daced5cfcadb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-02-03",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 81,
+      "id": "1525108959",
+      "name": "Code Editor for HTML CSS JS",
+      "developer": "Sajed Nahian",
+      "url": "https://apps.apple.com/nl/app/code-editor-for-html-css-js/id1525108959?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/21/bd/19/21bd19db-f312-461e-c65b-43eeb46782a7/AppIcon-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
+      "release_date": "2020-07-27",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 82,
+      "id": "6757657259",
+      "name": "DevMate - Connect & Debug",
+      "developer": "小玲 王",
+      "url": "https://apps.apple.com/nl/app/devmate-connect-debug/id6757657259?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/eb/ef/8aebef37-ff5f-e0f0-6502-f9c8fbf04552/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2026-01-13",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 83,
+      "id": "6805488091",
+      "name": "TeaGo - Gitea Mobile Client",
+      "developer": "Artem Svitelskyi",
+      "url": "https://apps.apple.com/nl/app/teago-gitea-mobile-client/id6805488091?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/54/ad/c754ad76-d562-866a-2b94-33d59611ca6f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2026-09-16",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 84,
+      "id": "6739738569",
+      "name": "Device Tester: Check & Monitor",
+      "developer": "Musa Tenekeci",
+      "url": "https://apps.apple.com/nl/app/device-tester-check-monitor/id6739738569?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/d2/7f/b8d27fbd-f815-8cd9-2aee-d3295672d312/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "release_date": "2024-12-29",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 85,
+      "id": "6835419710",
+      "name": "CloudConsole for AWS",
+      "developer": "CLOUDCONCUR LTD",
+      "url": "https://apps.apple.com/nl/app/cloudconsole-for-aws/id6835419710?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/7e/eb/d07eebee-c4ee-9b8d-28e6-cd66ebd8b3b5/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "release_date": "2026-11-18",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 86,
+      "id": "1528095640",
+      "name": "Interactful",
+      "developer": "Harley Thomas",
+      "url": "https://apps.apple.com/nl/app/interactful/id1528095640?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/92/d4/7092d44c-5640-af58-ebc4-39206e1bcf91/AppIcon-Primary-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
+      "release_date": "2020-10-30",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 87,
+      "id": "6670305730",
+      "name": "Browser Desktop",
+      "developer": "KeoGlobal",
+      "url": "https://apps.apple.com/nl/app/browser-desktop/id6670305730?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/59/eb/da59ebd9-5d8a-0b60-b4dc-fbe38eb02c19/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2024-08-30",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 88,
+      "id": "6821623389",
+      "name": "Loreweaver: Story Canvas",
+      "developer": "Yew Beng Tan",
+      "url": "https://apps.apple.com/nl/app/loreweaver-story-canvas/id6821623389?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/32/0d/b0320d8d-7eda-713b-7e10-3a159bcb59ef/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-10-27",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 89,
+      "id": "6755405013",
+      "name": "LeCodes",
+      "developer": "Mikhail Sitnikov",
+      "url": "https://apps.apple.com/nl/app/lecodes/id6755405013?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d0/01/a7/d001a7df-45ee-b37c-d783-2e2377bc4219/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2025-12-10",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 90,
+      "id": "6761634572",
+      "name": "STL & STEP File Viewer - Mes3D",
+      "developer": "ONNEX YAZILIM ANONIM SIRKETI",
+      "url": "https://apps.apple.com/nl/app/stl-step-file-viewer-mes3d/id6761634572?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/74/01/9e7401a2-69a2-1337-e4f5-8057246e1a00/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2026-04-18",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 91,
+      "id": "6839854460",
+      "name": "Windzak for Apache Airflow",
+      "developer": "FRENT IT BV",
+      "url": "https://apps.apple.com/nl/app/windzak-for-apache-airflow/id6839854460?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/34/3e/33343e18-3bc3-0de0-9aca-cbfc47dd9ffe/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-11-29",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 92,
+      "id": "1632249346",
+      "name": "Terminal#",
+      "developer": "Vasilii Shaidullin",
+      "url": "https://apps.apple.com/nl/app/terminal/id1632249346?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/83/2b/f5832b34-bd63-aa1e-6fc7-73685a2e9efc/AppIcon-0-1x_U007emarketing-0-10-0-85-220-0.png/100x100bb.png",
+      "release_date": "2022-07-20",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 93,
+      "id": "1544749600",
+      "name": "Swifty Compiler: Swift IDE",
+      "developer": "Hassan Taleb",
+      "url": "https://apps.apple.com/nl/app/swifty-compiler-swift-ide/id1544749600?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/c9/68/f1c968b3-3603-8688-33fd-4106e8f8d05a/SwiftyCompiler-0-0-1x_U007epad-0-0-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2020-12-31",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 94,
+      "id": "6757998015",
+      "name": "Digitale neon nachtok",
+      "developer": "Rihlat Riasah",
+      "url": "https://apps.apple.com/nl/app/digitale-neon-nachtok/id6757998015?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/c3/9c/acc39c51-6c97-5354-f0a8-07374bb1535b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2026-02-12",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 95,
+      "id": "1551292695",
+      "name": "Proxyman - Capture HTTPS",
+      "developer": "Proxyman LLC",
+      "url": "https://apps.apple.com/nl/app/proxyman-capture-https/id1551292695?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/b1/b6/15b1b674-6e16-0d1d-b341-6813d38c5e6e/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2021-03-10",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 96,
+      "id": "6757859949",
+      "name": "Moshi: herdr/tmux on SSH/MOSH",
+      "developer": "Moshi Tech Ltd.",
+      "url": "https://apps.apple.com/nl/app/moshi-herdr-tmux-on-ssh-mosh/id6757859949?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/36/ea/3436ea12-f3a5-9844-8a43-008fecfb1cec/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2026-01-21",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 97,
+      "id": "6766152470",
+      "name": "Loupe: What Apps Can See",
+      "developer": "Mysk Inc.",
+      "url": "https://apps.apple.com/nl/app/loupe-what-apps-can-see/id6766152470?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9a/63/47/9a6347a0-4d9b-deaf-a8fd-7314cd56c0ea/Loupe-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2026-06-05",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 98,
+      "id": "1519423539",
+      "name": "nRF Connect Device Manager",
+      "developer": "Nordic Semiconductor ASA",
+      "url": "https://apps.apple.com/nl/app/nrf-connect-device-manager/id1519423539?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/34/eb/8f34ebfc-92cc-ebb3-d98e-b670ca23366c/AppIcon-0-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "release_date": "2020-08-03",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 99,
+      "id": "6818260906",
+      "name": "Pydroid 3 - IDE for Python",
+      "developer": "THOMAS PEREZ",
+      "url": "https://apps.apple.com/nl/app/pydroid-3-ide-for-python/id6818260906?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/8d/1a/6d8d1a34-2aeb-a83d-54ca-e097ec3d40bf/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "release_date": "2026-11-24",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 100,
+      "id": "6470526961",
+      "name": "ProxMate",
+      "developer": "Lars Herres",
+      "url": "https://apps.apple.com/nl/app/proxmate/id6470526961?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/3b/8f/ee3b8f97-b6f8-a5cc-6556-cb2a934885c7/ProxMate_Icon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2023-11-22",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Ontwikkelaarstools",
+          "url": "https://apps.apple.com/nl/genre/ios-ontwikkelaarstools/id6026?uo=2"
+        }
+      ]
+    }
+  ]
+}

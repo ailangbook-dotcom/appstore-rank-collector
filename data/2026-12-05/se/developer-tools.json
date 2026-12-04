@@ -1,0 +1,1611 @@
+{
+  "collected_at": "2026-12-05T00:13:52.129354+09:00",
+  "date": "2026-12-05",
+  "country": "se",
+  "chart": "top-free",
+  "category": "developer-tools",
+  "genre_id": 6026,
+  "count": 100,
+  "apps": [
+    {
+      "rank": 1,
+      "id": "899247664",
+      "name": "TestFlight",
+      "developer": "Apple",
+      "url": "https://apps.apple.com/se/app/testflight/id899247664?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/ed/fb/b3edfb91-3ac2-080e-f4a1-49b5f93c7f31/AppIcon-0-1x_U007epad-0-1-0-P3-85-220-0.png/100x100bb.png",
+      "release_date": "2014-09-09",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "1477376905",
+      "name": "GitHub",
+      "developer": "GitHub",
+      "url": "https://apps.apple.com/se/app/github/id1477376905?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/f2/72/16f272fc-409b-b52b-f788-a85bb36869b4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2020-03-17",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "6813649254",
+      "name": "Rex by Superlogical",
+      "developer": "Superlogical",
+      "url": "https://apps.apple.com/se/app/rex-by-superlogical/id6813649254?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b4/f9/52/b4f95229-022e-e420-8d42-936e514574a2/App_Icon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/100x100bb.png",
+      "release_date": "2026-11-25",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "982107779",
+      "name": "Expo Go",
+      "developer": "Nametag",
+      "url": "https://apps.apple.com/se/app/expo-go/id982107779?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/08/45/f4084507-9aff-9c23-695f-8b2aa3db3e94/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2015-08-17",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "6767085653",
+      "name": "Grok Build",
+      "developer": "X Corp.",
+      "url": "https://apps.apple.com/se/app/grok-build/id6767085653?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/d0/54/c8d05496-c042-1e39-dd42-75605cf94abf/AppIcon-Light-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2026-06-29",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "640199958",
+      "name": "Apple Developer",
+      "developer": "Apple",
+      "url": "https://apps.apple.com/se/app/apple-developer/id640199958?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6e/9e/97/6e9e9778-c735-0266-6509-29df35babf56/AppIcon-Release-0-1x_U007epad-0-0-0-1-0-sRGB-85-220-0.png/100x100bb.png",
+      "release_date": "2013-06-03",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "6787819824",
+      "name": "T3 Code - Remote Claude & more",
+      "developer": "T3 Tools, Inc.",
+      "url": "https://apps.apple.com/se/app/t3-code-remote-claude-more/id6787819824?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/16/9b/0e169be0-19d4-72ae-18fc-cc5d175a0ad2/app-icon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-07-29",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "6788226734",
+      "name": "OpenCode",
+      "developer": "Anomaly Innovations, Inc.",
+      "url": "https://apps.apple.com/se/app/opencode/id6788226734?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/ff/a8/1cffa864-bb85-16cd-798e-c11ee4518fba/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2026-11-28",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "6755608044",
+      "name": "LocalDevVPN",
+      "developer": "Coxson Engineering LLC",
+      "url": "https://apps.apple.com/se/app/localdevvpn/id6755608044?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/0c/c0/f90cc0a7-6cf8-902c-11ce-5e5fa4ea2731/AppIcon-0-1x_U007epad-0-1-85-220-0.png/100x100bb.png",
+      "release_date": "2025-12-04",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "1405459188",
+      "name": "Scriptable",
+      "developer": "Simon B. Støvring",
+      "url": "https://apps.apple.com/se/app/scriptable/id1405459188?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/77/c8/0677c844-fccd-98d8-dabd-8606bcdcef56/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2018-09-21",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "id": "6504506653",
+      "name": "Sekai: Create · Remix · Play",
+      "developer": "Sekai",
+      "url": "https://apps.apple.com/se/app/sekai-create-remix-play/id6504506653?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2b/37/ad/2b37adb0-3fdb-c9ca-9f69-d483f3697c3e/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2024-06-21",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "id": "1614022293",
+      "name": "Replit: AI for Work",
+      "developer": "Replit",
+      "url": "https://apps.apple.com/se/app/replit-ai-for-work/id1614022293?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/ae/13/b6ae1306-05cc-af18-faf9-e6fa456a5348/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2022-10-18",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "id": "6766130217",
+      "name": "Orca IDE",
+      "developer": "Lovecast LLC",
+      "url": "https://apps.apple.com/se/app/orca-ide/id6766130217?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/a1/af/0aa1af6f-9b53-7759-6e09-8d9775b11978/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-05-08",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "id": "549039908",
+      "name": "Termius - Modern SSH Client",
+      "developer": "Termius Corporation",
+      "url": "https://apps.apple.com/se/app/termius-modern-ssh-client/id549039908?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bb/e5/c8/bbe5c87b-75ed-328d-c7e8-8abc66ada9da/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
+      "release_date": "2012-08-07",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "id": "1473805438",
+      "name": "a-Shell",
+      "developer": "Nicolas Holzschuch",
+      "url": "https://apps.apple.com/se/app/a-shell/id1473805438?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/8a/7d/de8a7d5c-73de-7f64-c64b-2f28844c239f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2019-10-25",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "id": "1234793120",
+      "name": "App Store Connect",
+      "developer": "Apple",
+      "url": "https://apps.apple.com/se/app/app-store-connect/id1234793120?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/f6/43/14f643e8-3973-1508-106d-43992797e6b2/AppIcon-0-1x_U007epad-0-0-0-1-0-0-P3-85-220-0.png/100x100bb.png",
+      "release_date": "2018-06-13",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "id": "6828898364",
+      "name": "Herdr",
+      "developer": "Herdr, Inc.",
+      "url": "https://apps.apple.com/se/app/herdr/id6828898364?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/45/ef/91/45ef9147-1056-29f9-dc14-554a78cbb282/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-11-06",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "id": "1586183808",
+      "name": "Retool Mobile",
+      "developer": "Retool, Inc.",
+      "url": "https://apps.apple.com/se/app/retool-mobile/id1586183808?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/90/50/1c9050ee-38ec-d31e-398a-afc5d83d288e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2022-03-16",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "id": "6475089549",
+      "name": "Matter Utilities",
+      "developer": "DIGITAL FORTRESS COMPANY LIMITED",
+      "url": "https://apps.apple.com/se/app/matter-utilities/id6475089549?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/e8/72/e5e87234-da3a-a8d3-93b8-746c4a9665e3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2024-01-11",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "id": "1602054864",
+      "name": "O-KAM Pro",
+      "developer": "Shenzhen VeePai IoT Intelligent Technology LLC",
+      "url": "https://apps.apple.com/se/app/o-kam-pro/id1602054864?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/0e/28/ad0e2814-156c-9266-db4b-068fbd029c4a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2022-01-06",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "id": "1543537943",
+      "name": "a-Shell mini",
+      "developer": "Nicolas Holzschuch",
+      "url": "https://apps.apple.com/se/app/a-shell-mini/id1543537943?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/17/ec/6817ec5b-1655-861f-2f0d-73d83c97e9d4/AppIcon-mini-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2020-12-09",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "id": "6808416358",
+      "name": "Freebuff: AI Coding Agent",
+      "developer": "Freebuff, Inc.",
+      "url": "https://apps.apple.com/se/app/freebuff-ai-coding-agent/id6808416358?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/e5/5e/80e55ee8-114b-efca-bacf-d81f86be43b0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-11-06",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "id": "1436902243",
+      "name": "iSH Shell",
+      "developer": "Theodore Dubois",
+      "url": "https://apps.apple.com/se/app/ish-shell/id1436902243?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/7a/78/e3/7a78e31a-10c7-f56e-822d-c1edf05d66e2/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+      "release_date": "2020-10-22",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "id": "1463298887",
+      "name": "Userscripts",
+      "developer": "Justin Wasack",
+      "url": "https://apps.apple.com/se/app/userscripts/id1463298887?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/be/20/47be20a2-fedd-cf0b-3a35-476ae727ae01/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2019-05-14",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "id": "6444399635",
+      "name": "Python Coding Editor & IDE App",
+      "developer": "Cloudbit d.o.o.",
+      "url": "https://apps.apple.com/se/app/python-coding-editor-ide-app/id6444399635?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/db/ed/62dbed0a-8e0d-fa6d-8b6c-6606c2cd7b27/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2022-11-16",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 26,
+      "id": "6790977764",
+      "name": "Hermes Conduit",
+      "developer": "Long Cheung Ho",
+      "url": "https://apps.apple.com/se/app/hermes-conduit/id6790977764?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/6a/33/fd6a33e6-d40e-51f0-c2ce-60a876b8fae7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2026-08-08",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "id": "6754570005",
+      "name": "N8N Automations — Nathan",
+      "developer": "FarFetched",
+      "url": "https://apps.apple.com/se/app/n8n-automations-nathan/id6754570005?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/97/2d/ec972dfd-7edd-7131-649b-e24c137269c5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2025-10-29",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "id": "6742807404",
+      "name": "Easy SSH",
+      "developer": "Argsment Limited",
+      "url": "https://apps.apple.com/se/app/easy-ssh/id6742807404?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/dc/62/f2dc6215-0cf7-dd6a-e898-3dcbd59dee46/AppIcon-0-0-1x_U007epad-0-0-0-1-0-P3-85-220.png/100x100bb.png",
+      "release_date": "2025-03-10",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 29,
+      "id": "6742102359",
+      "name": "Dashify for Netlify.com",
+      "developer": "FarFetched",
+      "url": "https://apps.apple.com/se/app/dashify-for-netlify-com/id6742102359?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3d/05/e1/3d05e165-39d8-cda9-e9e5-97ba6dc52f3e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2025-02-23",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 30,
+      "id": "1594898306",
+      "name": "Blink Shell, Build & Code",
+      "developer": "Blink Shell, Inc",
+      "url": "https://apps.apple.com/se/app/blink-shell-build-code/id1594898306?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/c2/bf/e5c2bfac-3c66-a993-5ccc-86a05024672c/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/100x100bb.png",
+      "release_date": "2022-02-09",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 31,
+      "id": "6835926804",
+      "name": "VibeWalk",
+      "developer": "Anders Lovbrand",
+      "url": "https://apps.apple.com/se/app/vibewalk/id6835926804?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/c0/81/a4c0812a-09c7-0b9e-a5e3-d122b4522280/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2026-11-24",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 32,
+      "id": "1462586500",
+      "name": "Python IDE & Jupyter – Juno",
+      "developer": "Rational Matter",
+      "url": "https://apps.apple.com/se/app/python-ide-jupyter-juno/id1462586500?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/f3/69/61f369e3-ec79-9173-6d0c-67fa16d73c30/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
+      "release_date": "2019-09-26",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 33,
+      "id": "6819981217",
+      "name": "LL Pair",
+      "developer": "SHU-CHIH LIN",
+      "url": "https://apps.apple.com/se/app/ll-pair/id6819981217?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/47/72/bd477247-429a-7c93-77aa-caf3f995c2bd/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-10-12",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 34,
+      "id": "6755712493",
+      "name": "Railway",
+      "developer": "RailwayApp",
+      "url": "https://apps.apple.com/se/app/railway/id6755712493?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/47/63/1c4763ce-b866-a6f6-5d89-b388bf3c4f22/ios-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-06-14",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 35,
+      "id": "6767006319",
+      "name": "Hermex",
+      "developer": "Uzair Ansar",
+      "url": "https://apps.apple.com/se/app/hermex/id6767006319?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/79/f5/f179f56e-7e51-4c83-864d-8d3ef90b2909/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2026-06-02",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 36,
+      "id": "6741714545",
+      "name": "Netli.fyi: Netlify Client",
+      "developer": "Fenrir Digital",
+      "url": "https://apps.apple.com/se/app/netli-fyi-netlify-client/id6741714545?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/7c/6d/c07c6df9-7016-6cb5-2489-8b8273c4bf64/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-02-09",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 37,
+      "id": "6759328000",
+      "name": "HTML Viewer : Editor & Creator",
+      "developer": "Hardik Khanesa",
+      "url": "https://apps.apple.com/se/app/html-viewer-editor-creator/id6759328000?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/3a/af/963aaf0d-8891-f20d-c296-c6a7e8d0c388/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/100x100bb.png",
+      "release_date": "2026-02-20",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 38,
+      "id": "1548193893",
+      "name": "Runestone Text Editor",
+      "developer": "Simon B. Støvring",
+      "url": "https://apps.apple.com/se/app/runestone-text-editor/id1548193893?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/44/53/0b445391-d21f-c199-37aa-065d81ec0b3b/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2022-05-05",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 39,
+      "id": "6828098828",
+      "name": "Kiro Enterprise",
+      "developer": "AMZN Mobile LLC",
+      "url": "https://apps.apple.com/se/app/kiro-enterprise/id6828098828?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/e6/82/b8e682c5-a0ba-204f-c141-208d971811db/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2026-11-19",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 40,
+      "id": "6757406313",
+      "name": "OpenCode Mobile App",
+      "developer": "Rodrigo Mendoza",
+      "url": "https://apps.apple.com/se/app/opencode-mobile-app/id6757406313?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/0c/70/cd0c7092-e4fe-f132-f1c8-8c2765db50fd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-01-26",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 41,
+      "id": "6792552173",
+      "name": "Orchestrator.Inc",
+      "developer": "Prateek Karnal",
+      "url": "https://apps.apple.com/se/app/orchestrator-inc/id6792552173?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/5e/4a/fe5e4a2f-5c75-1686-5bd9-efd2be633eef/AO-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2026-09-25",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 42,
+      "id": "1584825745",
+      "name": "Web Inspector",
+      "developer": "And a Dinosaur",
+      "url": "https://apps.apple.com/se/app/web-inspector/id1584825745?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/c1/f6/d2c1f6e0-ca8b-47cf-b7af-4fbfd9cd216e/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2021-09-16",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 43,
+      "id": "6788926383",
+      "name": "Paradev (formerly Superset)",
+      "developer": "Superset Inc.",
+      "url": "https://apps.apple.com/se/app/paradev-formerly-superset/id6788926383?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/ff/8a/66ff8a1f-b941-d433-b59d-becd9206d6af/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-09-09",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 44,
+      "id": "6768007081",
+      "name": "SUPAADMIN for Supabase",
+      "developer": "Sarfraz Ali Shaher Syed",
+      "url": "https://apps.apple.com/se/app/supaadmin-for-supabase/id6768007081?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/65/33/f9/6533f9e2-6130-d788-371a-02888e156612/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-05-27",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 45,
+      "id": "6759552936",
+      "name": "AI App Builder - FlutterPilot",
+      "developer": "Abrar Malekji",
+      "url": "https://apps.apple.com/se/app/ai-app-builder-flutterpilot/id6759552936?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/e3/3e/dee33e3b-8f1f-0dcd-42ad-7c9421a8455f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "release_date": "2026-03-15",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 46,
+      "id": "6781042920",
+      "name": "Kodo: Kodredigerare med AI",
+      "developer": "THEODOR TIBERIUS STEFAN",
+      "url": "https://apps.apple.com/se/app/kodo-kodredigerare-med-ai/id6781042920?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/09/89/5e098903-d63e-9049-ee23-f86d83c7ec64/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-07-07",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 47,
+      "id": "6756602615",
+      "name": "Analytics Widgets for Google",
+      "developer": "溪 罗",
+      "url": "https://apps.apple.com/se/app/analytics-widgets-for-google/id6756602615?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/c9/71/f4c971d1-ae15-de95-9485-3a4e837ab59d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2026-01-10",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 48,
+      "id": "6740740427",
+      "name": "Rev for Vercel",
+      "developer": "FarFetched",
+      "url": "https://apps.apple.com/se/app/rev-for-vercel/id6740740427?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/07/12/1d071270-cb40-f54c-f1a0-0ed58e7bdfa5/icon-ios-0-0-1x_U007epad-0-1-P3-85-220.png/100x100bb.png",
+      "release_date": "2025-02-20",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 49,
+      "id": "6778575618",
+      "name": "Prompt It Your AI Prompt Vault",
+      "developer": "Josh de leon",
+      "url": "https://apps.apple.com/se/app/prompt-it-your-ai-prompt-vault/id6778575618?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/c2/d9/43c2d914-a709-6c47-8dff-e8f61e07616d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-06-16",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 50,
+      "id": "6791228564",
+      "name": "Conductor.build",
+      "developer": "Melty, Inc.",
+      "url": "https://apps.apple.com/se/app/conductor-build/id6791228564?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/ff/d9/b0ffd99b-0064-5fa7-584e-7da428ccfbb4/conductor-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-09-14",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 51,
+      "id": "989642999",
+      "name": "Shelly - SSH Client",
+      "developer": "Touch Foo",
+      "url": "https://apps.apple.com/se/app/shelly-ssh-client/id989642999?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/86/cf/7186cf38-45f4-1b02-ec0e-4f46eef82f51/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/100x100bb.png",
+      "release_date": "2016-06-11",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 52,
+      "id": "1232603544",
+      "name": "HTTPBot: API & HTTP Client",
+      "developer": "Arvindh Sukumar",
+      "url": "https://apps.apple.com/se/app/httpbot-api-http-client/id1232603544?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/d0/c9/ead0c9a1-1ae2-aff6-bad7-5a184fbf734f/HTTPBot_Liquid_Glass-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
+      "release_date": "2017-05-06",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 53,
+      "id": "6746765552",
+      "name": "Cursornow - Cursor Dashboard",
+      "developer": "Chengdu Weisen Quwan Technology Co., Ltd",
+      "url": "https://apps.apple.com/se/app/cursornow-cursor-dashboard/id6746765552?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/96/54/80965411-9759-7bd9-5479-d8bc7398810e/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.jpeg/100x100bb.png",
+      "release_date": "2025-06-09",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 54,
+      "id": "6737447574",
+      "name": "XML Viewer & XML Editor",
+      "developer": "Utsav Mangla",
+      "url": "https://apps.apple.com/se/app/xml-viewer-xml-editor/id6737447574?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/cf/ce/75cfceae-35c6-c17f-3a6c-ec6b9c1cd04d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2024-10-30",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 55,
+      "id": "6504843668",
+      "name": "Terminux: SSH Client",
+      "developer": "HANSIFY TECHNOLOGIES",
+      "url": "https://apps.apple.com/se/app/terminux-ssh-client/id6504843668?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/b3/8a/68b38a64-b118-ff64-3c63-a8941baf8d01/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "release_date": "2024-06-28",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 56,
+      "id": "6762098511",
+      "name": "NeonLens",
+      "developer": "Alexander Hurley",
+      "url": "https://apps.apple.com/se/app/neonlens/id6762098511?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/07/0d/87070dc9-a996-75d6-9c0e-b02e95a07500/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-04-20",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 57,
+      "id": "6812947873",
+      "name": "Loop Habits Tracker",
+      "developer": "Syarif Ayra",
+      "url": "https://apps.apple.com/se/app/loop-habits-tracker/id6812947873?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/ea/20/ecea20a8-329d-66a1-0499-62937dd7bb15/AppIcon-1x_U007epad-0-1-85-220-0.png/100x100bb.png",
+      "release_date": "2026-09-21",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 58,
+      "id": "6757076319",
+      "name": "Grafium: Monitoring Dashboards",
+      "developer": "Boris Zhenikhov",
+      "url": "https://apps.apple.com/se/app/grafium-monitoring-dashboards/id6757076319?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ef/52/42/ef52426c-a6d5-a4f8-3498-6290b033a153/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2026-09-17",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 59,
+      "id": "6812113619",
+      "name": "Agent HUD",
+      "developer": "深皆 陈",
+      "url": "https://apps.apple.com/se/app/agent-hud/id6812113619?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/4f/d2/de4fd2c0-8865-571f-1776-7c4d96ad405a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-09-22",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 60,
+      "id": "6766011584",
+      "name": "NovyblePlatform",
+      "developer": "Gopal Sorathiya",
+      "url": "https://apps.apple.com/se/app/novybleplatform/id6766011584?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6e/b3/11/6eb31112-16e7-47aa-64ac-410bcbad209b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-05-22",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 61,
+      "id": "6770333049",
+      "name": "Firebase Console - Firedeck",
+      "developer": "Adam Gelatka",
+      "url": "https://apps.apple.com/se/app/firebase-console-firedeck/id6770333049?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/5f/95/fe5f95fa-abc9-2844-03a1-ea9a04810d93/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2026-06-05",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 62,
+      "id": "6753083462",
+      "name": "Power Apps Mobile Preview",
+      "developer": "Microsoft Corporation",
+      "url": "https://apps.apple.com/se/app/power-apps-mobile-preview/id6753083462?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/0b/d7/9d0bd7a6-a01a-513b-0fa0-35d5153849da/AppIcon-1x_U007epad-0-1-85-220-0.png/100x100bb.png",
+      "release_date": "2026-06-23",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 63,
+      "id": "6446215341",
+      "name": "Cookie-Editor",
+      "developer": "Christophe Gagnier",
+      "url": "https://apps.apple.com/se/app/cookie-editor/id6446215341?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/fa/56/54/fa56545f-d5db-1d67-a470-59a24e491ce2/AppIcon-0-0-1x_U007epad-0-85-220.png/100x100bb.png",
+      "release_date": "2023-03-13",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 64,
+      "id": "6740315748",
+      "name": "URL Editor Portable",
+      "developer": "金攀 虞",
+      "url": "https://apps.apple.com/se/app/url-editor-portable/id6740315748?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/ff/72/e7ff72b5-2c18-ad43-e1a0-ac0c018f6c91/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2025-01-09",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 65,
+      "id": "1058693037",
+      "name": "Bluetooth Terminal",
+      "developer": "Lukas Pistrol",
+      "url": "https://apps.apple.com/se/app/bluetooth-terminal/id1058693037?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/4e/bf/4c/4ebf4ce6-86ed-777b-fdf5-91fb27731560/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+      "release_date": "2015-11-20",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 66,
+      "id": "6764463488",
+      "name": "Codex Relay - Remote Codex App",
+      "developer": "Kang Sungyu",
+      "url": "https://apps.apple.com/se/app/codex-relay-remote-codex-app/id6764463488?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d0/c1/3d/d0c13d85-3ab9-640e-4dd0-b18f4e27a513/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-05-11",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 67,
+      "id": "1606772645",
+      "name": "Google Play Console",
+      "developer": "Google",
+      "url": "https://apps.apple.com/se/app/google-play-console/id1606772645?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/f0/35/9ef035e6-3a2e-494f-42b7-b9d3619202a4/logo_play_console_color-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220-0.png/100x100bb.png",
+      "release_date": "2024-08-27",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 68,
+      "id": "497714887",
+      "name": "WebSSH - Sysadmin Toolbox",
+      "developer": "MENGUS ARNAUD",
+      "url": "https://apps.apple.com/se/app/webssh-sysadmin-toolbox/id497714887?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/a6/4c/34a64cbd-f172-1647-50ce-91169ad73e67/WebSSH_TwentySix_Singularity-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2012-03-08",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 69,
+      "id": "6474268307",
+      "name": "Enchanted Developers Only",
+      "developer": "Augustinas Malinauskas",
+      "url": "https://apps.apple.com/se/app/enchanted-developers-only/id6474268307?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/50/4d/a2504d41-3095-85b6-4db0-9ae7ef0b8eaa/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2023-12-15",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 70,
+      "id": "6766152470",
+      "name": "Loupe: What Apps Can See",
+      "developer": "Mysk Inc.",
+      "url": "https://apps.apple.com/se/app/loupe-what-apps-can-see/id6766152470?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9a/63/47/9a6347a0-4d9b-deaf-a8fd-7314cd56c0ea/Loupe-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2026-06-05",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 71,
+      "id": "6444286049",
+      "name": "JavaScript & HTML Code Editor",
+      "developer": "Cloudbit d.o.o.",
+      "url": "https://apps.apple.com/se/app/javascript-html-code-editor/id6444286049?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/10/e2/4c10e265-4cc8-ce0a-dc49-4e52f9118e95/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2022-11-09",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 72,
+      "id": "1519423539",
+      "name": "nRF Connect Device Manager",
+      "developer": "Nordic Semiconductor ASA",
+      "url": "https://apps.apple.com/se/app/nrf-connect-device-manager/id1519423539?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/34/eb/8f34ebfc-92cc-ebb3-d98e-b670ca23366c/AppIcon-0-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "release_date": "2020-08-03",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 73,
+      "id": "896694807",
+      "name": "Git client - Working Copy",
+      "developer": "Anders Borum",
+      "url": "https://apps.apple.com/se/app/git-client-working-copy/id896694807?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/c6/51/50c6514d-a4c4-9dcc-8f21-f83bb972a095/Regular-Icon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2014-11-08",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 74,
+      "id": "1624454660",
+      "name": "nRF Device Firmware Update",
+      "developer": "Nordic Semiconductor ASA",
+      "url": "https://apps.apple.com/se/app/nrf-device-firmware-update/id1624454660?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/cd/bd/afcdbd65-ff79-ec96-a31a-235f0d1cd840/Icon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2022-06-17",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 75,
+      "id": "6822373026",
+      "name": "Expo Services",
+      "developer": "Nametag",
+      "url": "https://apps.apple.com/se/app/expo-services/id6822373026?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/2b/32/ac2b3259-80fa-cf2b-d17c-cb370efad8fc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-11-12",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 76,
+      "id": "1551292695",
+      "name": "Proxyman - Capture HTTPS",
+      "developer": "Proxyman LLC",
+      "url": "https://apps.apple.com/se/app/proxyman-capture-https/id1551292695?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/c1/cd/e1c1cde9-4370-b9ef-8bd2-8d06c2ff7115/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2021-03-10",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 77,
+      "id": "6788538720",
+      "name": "LocalRock",
+      "developer": "Sidon Kodraliu",
+      "url": "https://apps.apple.com/se/app/localrock/id6788538720?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/85/3c/c2853cc6-a2aa-4504-2261-6d105e8bd1b9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-07-16",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 78,
+      "id": "1568442831",
+      "name": "Desktop Browser • Zoomable",
+      "developer": "Actowise LLC",
+      "url": "https://apps.apple.com/se/app/desktop-browser-zoomable/id1568442831?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/e7/d4/cde7d4f2-6285-adcc-9925-0f722ec62145/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "release_date": "2021-05-23",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 79,
+      "id": "6772989485",
+      "name": "Cookie Editor för Safari",
+      "developer": "Devashy Rangpariya",
+      "url": "https://apps.apple.com/se/app/cookie-editor-f%C3%B6r-safari/id6772989485?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/c2/26/9fc226eb-33d6-6270-5a4c-e729e9933a4a/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/100x100bb.png",
+      "release_date": "2026-05-27",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 80,
+      "id": "1597305065",
+      "name": "Agile Planning Poker",
+      "developer": "Ryan Fielder",
+      "url": "https://apps.apple.com/se/app/agile-planning-poker/id1597305065?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/d3/59/2f/d3592f86-3cfc-3186-0ca5-2bec275094fa/AppIcon-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+      "release_date": "2021-12-01",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 81,
+      "id": "6739386030",
+      "name": "Bluetooth Controller BT/LE",
+      "developer": "Alper Vural",
+      "url": "https://apps.apple.com/se/app/bluetooth-controller-bt-le/id6739386030?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/6f/7b/566f7bc4-bffe-2db2-dc27-e80efdbfb7c0/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "release_date": "2024-12-20",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 82,
+      "id": "6822806502",
+      "name": "Grafanatic",
+      "developer": "Habib Kanso",
+      "url": "https://apps.apple.com/se/app/grafanatic/id6822806502?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/7a/30/bf7a3033-92f2-ff5c-9bc9-c419429a9c1b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-11-14",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 83,
+      "id": "6755794662",
+      "name": "rootshell: Local Terminal, SSH",
+      "developer": "Rootshell LLC",
+      "url": "https://apps.apple.com/se/app/rootshell-local-terminal-ssh/id6755794662?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/e6/9a/71e69a81-eee5-a79e-d5e3-405d9d1a8fd7/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2026-04-20",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 84,
+      "id": "1522870046",
+      "name": "Device Monitor²",
+      "developer": "Fast-Devs Project",
+      "url": "https://apps.apple.com/se/app/device-monitor/id1522870046?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/63/3c/b8633c20-ce0c-23cc-283a-b4ffd424d2b4/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2021-01-16",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 85,
+      "id": "6804648934",
+      "name": "LLMAPI: AI Chat & API",
+      "developer": "Tashfeen Ahmed",
+      "url": "https://apps.apple.com/se/app/llmapi-ai-chat-api/id6804648934?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/18/fb/59/18fb5922-dbc4-d0e9-ebe0-db30354ec264/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-09-05",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 86,
+      "id": "6840020348",
+      "name": "Qlaus: AI for Roblox Studio",
+      "developer": "Johannes Wiede",
+      "url": "https://apps.apple.com/se/app/qlaus-ai-for-roblox-studio/id6840020348?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0d/13/27/0d132710-0984-b0bb-41d7-1d5d866081ee/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+      "release_date": "2026-11-30",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 87,
+      "id": "6757859949",
+      "name": "Moshi: herdr/tmux on SSH/MOSH",
+      "developer": "Moshi Tech Ltd.",
+      "url": "https://apps.apple.com/se/app/moshi-herdr-tmux-on-ssh-mosh/id6757859949?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/96/61/0b9661b3-f5c5-b931-2145-7306c77cc5eb/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2026-01-21",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 88,
+      "id": "1575521212",
+      "name": "Tester - Super Intelligence",
+      "developer": "FJEDI",
+      "url": "https://apps.apple.com/se/app/tester-super-intelligence/id1575521212?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/6b/a4/7d6ba425-638d-ccc1-e5ac-113aa11f27c2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2021-10-19",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 89,
+      "id": "1666994628",
+      "name": "Az DevOps",
+      "developer": "PURPLESOFT SRL",
+      "url": "https://apps.apple.com/se/app/az-devops/id1666994628?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/63/7b/fc637bbc-b9f7-63ef-444e-fa3b0aa6252b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2023-03-01",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 90,
+      "id": "1666161500",
+      "name": "Glykol Case",
+      "developer": "Mekonomen",
+      "url": "https://apps.apple.com/se/app/glykol-case/id1666161500?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/72/29/877229fc-698d-b0fc-1512-a70c2742a5d2/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/100x100bb.png",
+      "release_date": "2024-08-22",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 91,
+      "id": "6469385251",
+      "name": "Xogot: Godot for iPad & iPhone",
+      "developer": "Xibbon, Inc",
+      "url": "https://apps.apple.com/se/app/xogot-godot-for-ipad-iphone/id6469385251?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/08/a5/be/08a5bedf-8bc9-1066-1177-dc96ccc6e0ce/Xogot-0-0-1x_U007epad-0-0-0-1-0-sRGB-0-85-220.png/100x100bb.png",
+      "release_date": "2025-05-05",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 92,
+      "id": "6747600765",
+      "name": "Beszel",
+      "developer": "BRUNO DURAND",
+      "url": "https://apps.apple.com/se/app/beszel/id6747600765?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/8b/83/3a8b833c-256b-bcc8-eba6-cc6a42df044d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "release_date": "2025-07-01",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 93,
+      "id": "6760646021",
+      "name": "NFC-verktyg: Läs/Skriv",
+      "developer": "裕涛 兰",
+      "url": "https://apps.apple.com/se/app/nfc-verktyg-l%C3%A4s-skriv/id6760646021?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/0a/70/1c0a70b0-6d93-cbdf-af81-670733e27158/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2026-03-24",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 94,
+      "id": "6738411328",
+      "name": "Python Coding",
+      "developer": "婉媚 邵",
+      "url": "https://apps.apple.com/se/app/python-coding/id6738411328?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/e4/48/13e4485e-b417-404a-d929-fc65051d6af2/AppIconPro-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2024-11-20",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 95,
+      "id": "6783102694",
+      "name": "Omnigent",
+      "developer": "Databricks Inc.",
+      "url": "https://apps.apple.com/se/app/omnigent/id6783102694?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/39/48/5e39484b-4687-85fc-7d4f-3ce6f57ef9bb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-07-10",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 96,
+      "id": "6757701908",
+      "name": "Claude Code Notifier Companion",
+      "developer": "TouchTap",
+      "url": "https://apps.apple.com/se/app/claude-code-notifier-companion/id6757701908?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/20/91/df2091d7-7110-ed21-87ea-94de50eb7df0/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2026-01-28",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 97,
+      "id": "6760034417",
+      "name": "Cosyra: AI Coding Agents",
+      "developer": "Portable Software, Corp.",
+      "url": "https://apps.apple.com/se/app/cosyra-ai-coding-agents/id6760034417?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/b1/c6/2eb1c64e-7277-e8b7-f4e0-e337ec0ddf42/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "release_date": "2026-03-31",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 98,
+      "id": "6803695916",
+      "name": "Alpha Overmind: AI-agenter",
+      "developer": "Pied Apps AB",
+      "url": "https://apps.apple.com/se/app/alpha-overmind-ai-agenter/id6803695916?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/b9/34/0cb93489-4be6-77bf-3845-c6cc73bcf0aa/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-09-14",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 99,
+      "id": "6782178844",
+      "name": "ZScripter: Visuella romaner",
+      "developer": "Connor Kulczytzky",
+      "url": "https://apps.apple.com/se/app/zscripter-visuella-romaner/id6782178844?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/91/83/79918351-85a9-540a-0931-95488216d864/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2026-06-27",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 100,
+      "id": "6739386670",
+      "name": "Termix: SSH Client & Terminal",
+      "developer": "Simon Zvara",
+      "url": "https://apps.apple.com/se/app/termix-ssh-client-terminal/id6739386670?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/f6/0b/d6f60b0d-561c-6474-52f9-64abc66c7562/AppIcon-0-0-1x_U007epad-0-1-0-P3-85-220.png/100x100bb.png",
+      "release_date": "2025-03-06",
+      "genres": [
+        {
+          "id": "6026",
+          "name": "Utvecklarverktyg",
+          "url": "https://apps.apple.com/se/genre/ios-utvecklarverktyg/id6026?uo=2"
+        }
+      ]
+    }
+  ]
+}

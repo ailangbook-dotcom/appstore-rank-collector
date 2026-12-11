@@ -1,0 +1,1611 @@
+{
+  "collected_at": "2026-12-12T00:11:21.713604+09:00",
+  "date": "2026-12-12",
+  "country": "kr",
+  "chart": "top-free",
+  "category": "finance",
+  "genre_id": 6015,
+  "count": 100,
+  "apps": [
+    {
+      "rank": 1,
+      "id": "6743190232",
+      "name": "하나은행, 새로워진 하나원큐를 경험해 보세요",
+      "developer": "Hana Bank",
+      "url": "https://apps.apple.com/kr/app/%ED%95%98%EB%82%98%EC%9D%80%ED%96%89-%EC%83%88%EB%A1%9C%EC%9B%8C%EC%A7%84-%ED%95%98%EB%82%98%EC%9B%90%ED%81%90%EB%A5%BC-%EA%B2%BD%ED%97%98%ED%95%B4-%EB%B3%B4%EC%84%B8%EC%9A%94/id6743190232?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/47/6e/90476ed0-fb0f-8f62-f387-173a156bb99b/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2026-02-18",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "6553966660",
+      "name": "실손24",
+      "developer": "Korean Insurance Development Institute Inc.",
+      "url": "https://apps.apple.com/kr/app/%EC%8B%A4%EC%86%9024/id6553966660?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/4e/5e/bf4e5e78-14f8-927e-4a0d-74a72c8e9dce/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "release_date": "2024-09-30",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "1470361790",
+      "name": "모바일티머니",
+      "developer": "Tmoney Co., Ltd",
+      "url": "https://apps.apple.com/kr/app/%EB%AA%A8%EB%B0%94%EC%9D%BC%ED%8B%B0%EB%A8%B8%EB%8B%88/id1470361790?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/d9/54/59d95472-85f1-7910-2ecd-0103f2071b2f/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "release_date": "2020-03-29",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "357484932",
+      "name": "신한 슈퍼SOL - 신한 유니버셜 금융 앱",
+      "developer": "SHINHAN BANK",
+      "url": "https://apps.apple.com/kr/app/%EC%8B%A0%ED%95%9C-%EC%8A%88%ED%8D%BCsol-%EC%8B%A0%ED%95%9C-%EC%9C%A0%EB%8B%88%EB%B2%84%EC%85%9C-%EA%B8%88%EC%9C%B5-%EC%95%B1/id357484932?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/5c/17/0b5c17b0-955f-2538-648a-0a22fbc03dfc/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "release_date": "2010-03-09",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "1554807824",
+      "name": "네이버페이",
+      "developer": "Naver Financial Corporation",
+      "url": "https://apps.apple.com/kr/app/%EB%84%A4%EC%9D%B4%EB%B2%84%ED%8E%98%EC%9D%B4/id1554807824?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/91/01/ee9101c8-131f-9a3f-9ba6-d780e0225649/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2021-08-06",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "1641628055",
+      "name": "NH올원뱅크(농협은행 대표 플랫폼)",
+      "developer": "NH농협은행",
+      "url": "https://apps.apple.com/kr/app/nh%EC%98%AC%EC%9B%90%EB%B1%85%ED%81%AC-%EB%86%8D%ED%98%91%EC%9D%80%ED%96%89-%EB%8C%80%ED%91%9C-%ED%94%8C%EB%9E%AB%ED%8F%BC/id1641628055?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/82/56/16825679-15e2-8684-4275-d778885bbfc3/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "release_date": "2023-01-27",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "1464496236",
+      "name": "카카오페이",
+      "developer": "kakaopay corp.",
+      "url": "https://apps.apple.com/kr/app/%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%8E%98%EC%9D%B4/id1464496236?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/c3/87/e1c38779-4bef-d9ae-1ef6-34676fa9397d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "release_date": "2019-05-28",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "839333328",
+      "name": "토스",
+      "developer": "Viva Republica",
+      "url": "https://apps.apple.com/kr/app/%ED%86%A0%EC%8A%A4/id839333328?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/2e/7c/962e7c1f-719a-111e-dfaf-2fe5c8b701a8/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2014-03-27",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "6738372450",
+      "name": "디지털온누리",
+      "developer": "한국조폐공사",
+      "url": "https://apps.apple.com/kr/app/%EB%94%94%EC%A7%80%ED%84%B8%EC%98%A8%EB%88%84%EB%A6%AC/id6738372450?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/1e/35/4b1e35fa-ee47-2727-42eb-3f488f3cb589/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2025-02-27",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "379577046",
+      "name": "모니모(삼성금융통합앱) 생명 화재 카드 증권",
+      "developer": "Samsungcard Co., Ltd.",
+      "url": "https://apps.apple.com/kr/app/%EB%AA%A8%EB%8B%88%EB%AA%A8-%EC%82%BC%EC%84%B1%EA%B8%88%EC%9C%B5%ED%86%B5%ED%95%A9%EC%95%B1-%EC%83%9D%EB%AA%85-%ED%99%94%EC%9E%AC-%EC%B9%B4%EB%93%9C-%EC%A6%9D%EA%B6%8C/id379577046?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/69/11/5f691199-5f9e-b001-7089-41ab4bcd3c7d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2010-07-23",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "id": "1321282064",
+      "name": "내 곁에 국민연금",
+      "developer": "국민연금공단",
+      "url": "https://apps.apple.com/kr/app/%EB%82%B4-%EA%B3%81%EC%97%90-%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88/id1321282064?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/95/58/a995589c-0a6c-2be1-6968-fee7d26a85ed/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2018-02-21",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "id": "1258016944",
+      "name": "카카오뱅크",
+      "developer": "KakaoBank Corp.",
+      "url": "https://apps.apple.com/kr/app/%EC%B9%B4%EC%B9%B4%EC%98%A4%EB%B1%85%ED%81%AC/id1258016944?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/db/8d/95db8d3e-8846-c23c-f9ad-a72203cb53ef/AppIcon_real-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2017-07-26",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "id": "495157796",
+      "name": "국세청 홈택스",
+      "developer": "국세청",
+      "url": "https://apps.apple.com/kr/app/%EA%B5%AD%EC%84%B8%EC%B2%AD-%ED%99%88%ED%83%9D%EC%8A%A4/id495157796?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/47/12/de47127c-2c23-77a4-fa7b-c2d14256d198/AppIcon-0-0-1x_U007emarketing-0-0-0-11-0-0-85-220.png/100x100bb.png",
+      "release_date": "2012-01-27",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "id": "1141258007",
+      "name": "PASS by SKT",
+      "developer": "SK Telecom",
+      "url": "https://apps.apple.com/kr/app/pass-by-skt/id1141258007?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/04/6e/04046e17-9890-604f-0003-9b5492c9845c/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "release_date": "2016-09-04",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "id": "847268987",
+      "name": "하나Pay(하나카드)",
+      "developer": "Hana Card Co., Ltd.",
+      "url": "https://apps.apple.com/kr/app/%ED%95%98%EB%82%98pay-%ED%95%98%EB%82%98%EC%B9%B4%EB%93%9C/id847268987?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/70/9b/71709bcb-26dc-9f8b-dfc4-142383d5b107/AppIcon-0-1x_U007ephone-0-11-0-sRGB-85-220-0.png/100x100bb.png",
+      "release_date": "2014-04-16",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "id": "695436326",
+      "name": "KB Pay",
+      "developer": "KB KOOKMINCARD CO., LTD.",
+      "url": "https://apps.apple.com/kr/app/kb-pay/id695436326?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/f0/fd/58f0fde3-5865-cf76-d08f-1a492df3e09a/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2013-09-16",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "id": "373742138",
+      "name": "KB스타뱅킹",
+      "developer": "Kookmin Bank Co., Ltd.",
+      "url": "https://apps.apple.com/kr/app/kb%EC%8A%A4%ED%83%80%EB%B1%85%ED%82%B9/id373742138?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/51/3f/80513f60-d263-83ba-b23d-a52581c25793/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/100x100bb.png",
+      "release_date": "2010-05-27",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "id": "1445130863",
+      "name": "KB손해보험 공식앱 (대표+다이렉트 통합)",
+      "developer": "KB INSURANCE CO,.LTD.",
+      "url": "https://apps.apple.com/kr/app/kb%EC%86%90%ED%95%B4%EB%B3%B4%ED%97%98-%EA%B3%B5%EC%8B%9D%EC%95%B1-%EB%8C%80%ED%91%9C-%EB%8B%A4%EC%9D%B4%EB%A0%89%ED%8A%B8-%ED%86%B5%ED%95%A9/id1445130863?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/16/6b/0a166b0d-aa53-4e17-bba5-7095180d24d2/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "release_date": "2018-12-28",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "id": "1147394645",
+      "name": "PASS by U+",
+      "developer": "LG Uplus",
+      "url": "https://apps.apple.com/kr/app/pass-by-u/id1147394645?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/8f/cd/978fcd0b-0a95-02ee-05d9-8305424747b9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2016-12-15",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "id": "1470181651",
+      "name": "우리WON뱅킹",
+      "developer": "Woori Bank",
+      "url": "https://apps.apple.com/kr/app/%EC%9A%B0%EB%A6%ACwon%EB%B1%85%ED%82%B9/id1470181651?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/8f/9b/368f9ba6-ab60-4cea-606a-8c5452766fc7/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2019-08-15",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "id": "1134371550",
+      "name": "PASS by KT",
+      "developer": "KT Corporation",
+      "url": "https://apps.apple.com/kr/app/pass-by-kt/id1134371550?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/7d/ac/057dacff-93c0-1fda-9e8c-cfac17a44a58/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "release_date": "2016-09-02",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "id": "572462317",
+      "name": "신한 SOL페이 - 신한카드 대표플랫폼",
+      "developer": "Shinhan Card Co., Ltd.",
+      "url": "https://apps.apple.com/kr/app/%EC%8B%A0%ED%95%9C-sol%ED%8E%98%EC%9D%B4-%EC%8B%A0%ED%95%9C%EC%B9%B4%EB%93%9C-%EB%8C%80%ED%91%9C%ED%94%8C%EB%9E%AB%ED%8F%BC/id572462317?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c6/a6/dc/c6a6dc8d-d6b4-3d31-537d-b350cc7dea8c/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "release_date": "2012-11-05",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "id": "1460543865",
+      "name": "i-ONE Bank - 개인고객용",
+      "developer": "INDUSTRIAL BANK OF KOREA",
+      "url": "https://apps.apple.com/kr/app/i-one-bank-%EA%B0%9C%EC%9D%B8%EA%B3%A0%EA%B0%9D%EC%9A%A9/id1460543865?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/8a/87/3d8a8796-c14a-f281-2d2a-d9f9ce999abd/AppIcon-0-1x_U007ephone-0-1-0-sRGB-85-220-0.png/100x100bb.png",
+      "release_date": "2019-05-20",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "id": "1178872627",
+      "name": "케이뱅크",
+      "developer": "케이뱅크",
+      "url": "https://apps.apple.com/kr/app/%EC%BC%80%EC%9D%B4%EB%B1%85%ED%81%AC/id1178872627?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/60/58/546058b0-7611-05ca-791b-04bfff2b6597/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "release_date": "2017-04-01",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "id": "1614585856",
+      "name": "현대해상 모바일 앱",
+      "developer": "현대해상 화재보험",
+      "url": "https://apps.apple.com/kr/app/%ED%98%84%EB%8C%80%ED%95%B4%EC%83%81-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EC%95%B1/id1614585856?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/10/ae/6210ae82-22bf-f241-c7da-35e6210d1174/AppIcon-0-1x_U007emarketing-0-9-0-85-220-0.png/100x100bb.png",
+      "release_date": "2022-04-17",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 26,
+      "id": "1131147442",
+      "name": "NH콕뱅크(농협)",
+      "developer": "National Agricultural Cooperative Federation",
+      "url": "https://apps.apple.com/kr/app/nh%EC%BD%95%EB%B1%85%ED%81%AC-%EB%86%8D%ED%98%91/id1131147442?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/fe/08/0afe08d0-31d2-ceb2-fda7-d7542cb86ddf/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2016-07-21",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "id": "702653088",
+      "name": "현대카드",
+      "developer": "HyundaiCard Co., Ltd.",
+      "url": "https://apps.apple.com/kr/app/%ED%98%84%EB%8C%80%EC%B9%B4%EB%93%9C/id702653088?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/0f/7a/cf0f7a50-321c-da56-27ff-2f974e8e002f/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2013-09-17",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "id": "1177889176",
+      "name": "NH pay(NH페이)",
+      "developer": "NH농협은행",
+      "url": "https://apps.apple.com/kr/app/nh-pay-nh%ED%8E%98%EC%9D%B4/id1177889176?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/e8/ad/4ae8ade6-2980-a451-9e61-c5a0ebce4fe4/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2016-12-04",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 29,
+      "id": "1038288833",
+      "name": "하나머니(트래블로그)",
+      "developer": "Hana Card Co., Ltd.",
+      "url": "https://apps.apple.com/kr/app/%ED%95%98%EB%82%98%EB%A8%B8%EB%8B%88-%ED%8A%B8%EB%9E%98%EB%B8%94%EB%A1%9C%EA%B7%B8/id1038288833?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/95/a0/d795a09b-c220-0afa-13a1-f973cb9c669c/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2015-10-15",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 30,
+      "id": "430297602",
+      "name": "DB손해보험",
+      "developer": "DB Insurance Co., Ltd.",
+      "url": "https://apps.apple.com/kr/app/db%EC%86%90%ED%95%B4%EB%B3%B4%ED%97%98/id430297602?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/bd/46/efbd460d-ff66-870b-9bc3-3f8b69b58749/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "release_date": "2011-04-27",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 31,
+      "id": "1499598869",
+      "name": "우리카드 우리WON카드",
+      "developer": "WOORICARD",
+      "url": "https://apps.apple.com/kr/app/%EC%9A%B0%EB%A6%AC%EC%B9%B4%EB%93%9C-%EC%9A%B0%EB%A6%ACwon%EC%B9%B4%EB%93%9C/id1499598869?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/e4/83/e0e48354-d8f8-1e0d-76b4-e3c4da1aba37/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "release_date": "2020-09-28",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 32,
+      "id": "688047200",
+      "name": "디지로카(롯데카드)",
+      "developer": "LOTTE CARD CO, LTD.",
+      "url": "https://apps.apple.com/kr/app/%EB%94%94%EC%A7%80%EB%A1%9C%EC%B9%B4-%EB%A1%AF%EB%8D%B0%EC%B9%B4%EB%93%9C/id688047200?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/ea/5e/97ea5e44-f58a-17f0-e00c-51f239eaaed6/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2013-09-13",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 33,
+      "id": "1444712671",
+      "name": "NH스마트뱅킹",
+      "developer": "National Agricultural Cooperative Federation",
+      "url": "https://apps.apple.com/kr/app/nh%EC%8A%A4%EB%A7%88%ED%8A%B8%EB%B1%85%ED%82%B9/id1444712671?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/08/68/6b086898-454f-7c04-6b09-33d25949247d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2018-12-07",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 34,
+      "id": "1460769945",
+      "name": "트래블월렛 – travel Pay",
+      "developer": "Travel Wallet Co., Ltd.",
+      "url": "https://apps.apple.com/kr/app/%ED%8A%B8%EB%9E%98%EB%B8%94%EC%9B%94%EB%A0%9B-travel-pay/id1460769945?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/bf/1a/f2bf1a12-2803-1bf3-8b36-c5f0bfec7401/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2019-05-10",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 35,
+      "id": "886095123",
+      "name": "메리츠화재 공식 앱",
+      "developer": "메리츠 화재",
+      "url": "https://apps.apple.com/kr/app/%EB%A9%94%EB%A6%AC%EC%B8%A0%ED%99%94%EC%9E%AC-%EA%B3%B5%EC%8B%9D-%EC%95%B1/id886095123?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/7b/8f/5a7b8f80-9434-0fff-2b6e-cbf6cb38a982/AppIcon_1-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+      "release_date": "2014-06-21",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 36,
+      "id": "385847124",
+      "name": "모바일지로",
+      "developer": "KFTC",
+      "url": "https://apps.apple.com/kr/app/%EB%AA%A8%EB%B0%94%EC%9D%BC%EC%A7%80%EB%A1%9C/id385847124?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/84/ca/ce84ca83-5900-f9eb-4590-1fe5daae12e8/AppIcon-0-0-1x_U007emarketing-0-2-85-220.png/100x100bb.png",
+      "release_date": "2010-08-25",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 37,
+      "id": "1225117985",
+      "name": "어카운트인포-계좌정보통합관리",
+      "developer": "KFTC",
+      "url": "https://apps.apple.com/kr/app/%EC%96%B4%EC%B9%B4%EC%9A%B4%ED%8A%B8%EC%9D%B8%ED%8F%AC-%EA%B3%84%EC%A2%8C%EC%A0%95%EB%B3%B4%ED%86%B5%ED%95%A9%EA%B4%80%EB%A6%AC/id1225117985?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/26/ae/2e26ae7f-c6e0-7c57-cbe2-452add6adf08/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2017-04-20",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 38,
+      "id": "398456030",
+      "name": "뱅크페이 - 금융기관 공동 계좌이체 결제, 제로페이",
+      "developer": "KFTC",
+      "url": "https://apps.apple.com/kr/app/%EB%B1%85%ED%81%AC%ED%8E%98%EC%9D%B4-%EA%B8%88%EC%9C%B5%EA%B8%B0%EA%B4%80-%EA%B3%B5%EB%8F%99-%EA%B3%84%EC%A2%8C%EC%9D%B4%EC%B2%B4-%EA%B2%B0%EC%A0%9C-%EC%A0%9C%EB%A1%9C%ED%8E%98%EC%9D%B4/id398456030?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/0e/68/de0e6804-daf8-b7b3-478f-f9c643dc188c/AppIcon-0-0-1x_U007emarketing-0-3-85-220.png/100x100bb.png",
+      "release_date": "2010-10-30",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 39,
+      "id": "6787290101",
+      "name": "머니차곡 - 똑똑한 공유 가계부",
+      "developer": "Egg Toast Lab",
+      "url": "https://apps.apple.com/kr/app/%EB%A8%B8%EB%8B%88%EC%B0%A8%EA%B3%A1-%EB%98%91%EB%98%91%ED%95%9C-%EA%B3%B5%EC%9C%A0-%EA%B0%80%EA%B3%84%EB%B6%80/id6787290101?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/8b/2c/438b2c99-b86a-2f92-ee5f-6f271ee6b17b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2026-07-09",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 40,
+      "id": "390413333",
+      "name": "삼성화재 라운지",
+      "developer": "SAMSUNG FIRE & MARINE INSURANCE Co.Ltd",
+      "url": "https://apps.apple.com/kr/app/%EC%82%BC%EC%84%B1%ED%99%94%EC%9E%AC-%EB%9D%BC%EC%9A%B4%EC%A7%80/id390413333?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/b3/6c/a8b36c2d-05a0-646b-0720-026faec77636/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "release_date": "2010-10-28",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 41,
+      "id": "6449449658",
+      "name": "지역상품권_chak",
+      "developer": "한국조폐공사",
+      "url": "https://apps.apple.com/kr/app/%EC%A7%80%EC%97%AD%EC%83%81%ED%92%88%EA%B6%8C-chak/id6449449658?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/86/02/9b860223-723d-929f-55f9-f11bde6aad62/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2023-06-10",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 42,
+      "id": "1031843830",
+      "name": "현대백화점",
+      "developer": "Hyundai Department Store Co., Ltd.",
+      "url": "https://apps.apple.com/kr/app/%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90/id1031843830?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/93/cb/67/93cb6716-5526-a883-822a-975ced0da228/AppIconX-0-0-1x_U007ephone-0-11-0-85-220.png/100x100bb.png",
+      "release_date": "2015-10-12",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 43,
+      "id": "959889713",
+      "name": "한화손보 모바일 앱",
+      "developer": "Hanwha General Insurance Co., Ltd.",
+      "url": "https://apps.apple.com/kr/app/%ED%95%9C%ED%99%94%EC%86%90%EB%B3%B4-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EC%95%B1/id959889713?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/67/c7/ab67c74a-c6bf-4a92-132d-33297bd0cdef/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/100x100bb.png",
+      "release_date": "2015-02-11",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 44,
+      "id": "1248716281",
+      "name": "미래에셋증권 MAPS",
+      "developer": "Mirae Asset Securities Co., Ltd.",
+      "url": "https://apps.apple.com/kr/app/%EB%AF%B8%EB%9E%98%EC%97%90%EC%85%8B%EC%A6%9D%EA%B6%8C-maps/id1248716281?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/c4/d4/95c4d4bf-94b3-4632-940b-0b7786d92638/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2017-06-24",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 45,
+      "id": "1492433957",
+      "name": "서민금융 잇다",
+      "developer": "Korea Inclusive Finance Agency",
+      "url": "https://apps.apple.com/kr/app/%EC%84%9C%EB%AF%BC%EA%B8%88%EC%9C%B5-%EC%9E%87%EB%8B%A4/id1492433957?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/82/83/ad828336-1a12-97e8-a223-0013d67b6426/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "release_date": "2020-01-05",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 46,
+      "id": "410187082",
+      "name": "한전ON",
+      "developer": "한국전력공사",
+      "url": "https://apps.apple.com/kr/app/%ED%95%9C%EC%A0%84on/id410187082?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/fb/30/c7fb30be-6ee3-b3ba-6d5b-1df88bb3b57e/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "release_date": "2010-12-23",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 47,
+      "id": "1460544457",
+      "name": "사이다뱅크(교보SBI저축은행)",
+      "developer": "SBI Savings Bank",
+      "url": "https://apps.apple.com/kr/app/%EC%82%AC%EC%9D%B4%EB%8B%A4%EB%B1%85%ED%81%AC-%EA%B5%90%EB%B3%B4sbi%EC%A0%80%EC%B6%95%EC%9D%80%ED%96%89/id1460544457?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/c5/25/60c525fc-c1fc-481f-f8e3-cfa0294510b8/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2019-06-15",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 48,
+      "id": "369125087",
+      "name": "페이북/ISP",
+      "developer": "VP Inc.",
+      "url": "https://apps.apple.com/kr/app/%ED%8E%98%EC%9D%B4%EB%B6%81-isp/id369125087?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/02/af/0902afea-96c5-8531-1226-1356c4e36274/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "release_date": "2010-05-10",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 49,
+      "id": "6755097570",
+      "name": "하나증권V-대표MTS(NEW)",
+      "developer": "Hana Securities Co., Ltd.",
+      "url": "https://apps.apple.com/kr/app/%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8Cv-%EB%8C%80%ED%91%9Cmts-new/id6755097570?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/07/93/90079367-ea79-0283-fdde-0cf1aeb4f15b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-09-05",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 50,
+      "id": "1570370057",
+      "name": "키움증권 영웅문S#(NEW)",
+      "developer": "Kiwoom Securities Co., Ltd.",
+      "url": "https://apps.apple.com/kr/app/%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C-%EC%98%81%EC%9B%85%EB%AC%B8s-new/id1570370057?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/af/59/a3af5953-a9b2-a3dc-c892-a73a4294b83b/AppIcon-1x_U007ephone-0-11-0-85-220-0.png/100x100bb.png",
+      "release_date": "2022-05-03",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 51,
+      "id": "6800146138",
+      "name": "쓰론 Throne",
+      "developer": "TALENTREE",
+      "url": "https://apps.apple.com/kr/app/%EC%93%B0%EB%A1%A0-throne/id6800146138?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/88/4e/3f884e5f-abfa-4e6b-1865-84f604ff8d07/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "release_date": "2026-09-03",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 52,
+      "id": "425089902",
+      "name": "MG더뱅킹",
+      "developer": "KFCC",
+      "url": "https://apps.apple.com/kr/app/mg%EB%8D%94%EB%B1%85%ED%82%B9/id425089902?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/ee/72/62ee7248-3311-a5c3-277d-720d53c2fd51/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2011-03-16",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 53,
+      "id": "666237916",
+      "name": "SSGPAY - 혜택 위의 혜택",
+      "developer": "SSG Payments Corp.",
+      "url": "https://apps.apple.com/kr/app/ssgpay-%ED%98%9C%ED%83%9D-%EC%9C%84%EC%9D%98-%ED%98%9C%ED%83%9D/id666237916?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/2a/ce/762ace05-b307-a30c-d3b2-f064d683415b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2013-07-22",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 54,
+      "id": "1484594804",
+      "name": "시그널플래너-보험 수수료 정찰제",
+      "developer": "HABITFACTORY",
+      "url": "https://apps.apple.com/kr/app/%EC%8B%9C%EA%B7%B8%EB%84%90%ED%94%8C%EB%9E%98%EB%84%88-%EB%B3%B4%ED%97%98-%EC%88%98%EC%88%98%EB%A3%8C-%EC%A0%95%EC%B0%B0%EC%A0%9C/id1484594804?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/15/38/62153831-991c-f5af-a925-9727fe9801d5/AppIconCustomer-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2019-11-07",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 55,
+      "id": "1448335675",
+      "name": "한화생명",
+      "developer": "HANWHALIFE CORPORATION",
+      "url": "https://apps.apple.com/kr/app/%ED%95%9C%ED%99%94%EC%83%9D%EB%AA%85/id1448335675?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/99/1b/ff991b55-31e5-810b-b605-df06b97eaecd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2019-01-16",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 56,
+      "id": "1621986905",
+      "name": "한투-한국투자증권,MTS,투자,증권,해외주식,주식어플",
+      "developer": "Korea Investment & Securities Co., Ltd.",
+      "url": "https://apps.apple.com/kr/app/%ED%95%9C%ED%88%AC-%ED%95%9C%EA%B5%AD%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C-mts-%ED%88%AC%EC%9E%90-%EC%A6%9D%EA%B6%8C-%ED%95%B4%EC%99%B8%EC%A3%BC%EC%8B%9D-%EC%A3%BC%EC%8B%9D%EC%96%B4%ED%94%8C/id1621986905?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/b3/60/75b36066-bb4a-1a16-7d25-413cce153b4e/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2022-06-25",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 57,
+      "id": "6738555765",
+      "name": "IBK 카드",
+      "developer": "INDUSTRIAL BANK OF KOREA",
+      "url": "https://apps.apple.com/kr/app/ibk-%EC%B9%B4%EB%93%9C/id6738555765?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/b7/9e/b3b79e50-7c64-72f3-02db-f15823db8098/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2024-12-15",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 58,
+      "id": "1288387246",
+      "name": "우체국보험",
+      "developer": "ePost",
+      "url": "https://apps.apple.com/kr/app/%EC%9A%B0%EC%B2%B4%EA%B5%AD%EB%B3%B4%ED%97%98/id1288387246?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/0e/b7/610eb76a-db06-d148-f75e-4d944e417f58/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2017-12-14",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 59,
+      "id": "457816753",
+      "name": "NICE지키미",
+      "developer": "NICE Information Service Co., Ltd.",
+      "url": "https://apps.apple.com/kr/app/nice%EC%A7%80%ED%82%A4%EB%AF%B8/id457816753?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/ca/35/6aca35e5-f327-f501-f28e-be954de306f0/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "release_date": "2012-01-12",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 60,
+      "id": "1469002262",
+      "name": "SB톡톡플러스",
+      "developer": "FEDERATION OF SAVINGS BANK",
+      "url": "https://apps.apple.com/kr/app/sb%ED%86%A1%ED%86%A1%ED%94%8C%EB%9F%AC%EC%8A%A4/id1469002262?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/74/00/8b7400ca-0586-2c6e-6321-2bf75e3792f3/sb_icon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2019-09-08",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 61,
+      "id": "1484456647",
+      "name": "신협 온뱅크",
+      "developer": "National Credit Union Federation of Korea",
+      "url": "https://apps.apple.com/kr/app/%EC%8B%A0%ED%98%91-%EC%98%A8%EB%B1%85%ED%81%AC/id1484456647?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/b2/2a/6db22a33-4169-5f80-f2e9-1024e26858cb/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/100x100bb.png",
+      "release_date": "2020-01-18",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 62,
+      "id": "6738371777",
+      "name": "i-ONE Bank - 기업고객용",
+      "developer": "INDUSTRIAL BANK OF KOREA",
+      "url": "https://apps.apple.com/kr/app/i-one-bank-%EA%B8%B0%EC%97%85%EA%B3%A0%EA%B0%9D%EC%9A%A9/id6738371777?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/66/06/09660603-4d6a-f6c4-dca8-e175a0a022c4/AppIcon-1x_U007emarketing-0-6-0-sRGB-85-220-0.png/100x100bb.png",
+      "release_date": "2024-12-10",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 63,
+      "id": "467936485",
+      "name": "위플 가계부 - Weple Money",
+      "developer": "bumblebee",
+      "url": "https://apps.apple.com/kr/app/%EC%9C%84%ED%94%8C-%EA%B0%80%EA%B3%84%EB%B6%80-weple-money/id467936485?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/7f/62/f67f620f-6cd5-37c1-a6ff-7828cad5d499/AppIcon-Lite-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2011-10-12",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 64,
+      "id": "1482071412",
+      "name": "기금e든든",
+      "developer": "주택도시보증공사",
+      "url": "https://apps.apple.com/kr/app/%EA%B8%B0%EA%B8%88e%EB%93%A0%EB%93%A0/id1482071412?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/a7/78/9ca77859-c4bb-88c7-f70d-f5f1e66a218d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "release_date": "2019-11-15",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 65,
+      "id": "973344869",
+      "name": "OK 저축은행",
+      "developer": "OK SAVINGS BANK co., ltd.",
+      "url": "https://apps.apple.com/kr/app/ok-%EC%A0%80%EC%B6%95%EC%9D%80%ED%96%89/id973344869?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/59/32/07593292-1756-5341-06e8-955fcae486d9/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2015-03-20",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 66,
+      "id": "1150231646",
+      "name": "삼성증권 mPOP",
+      "developer": "SAMSUNG SECURITIES Co., LTD.",
+      "url": "https://apps.apple.com/kr/app/%EC%82%BC%EC%84%B1%EC%A6%9D%EA%B6%8C-mpop/id1150231646?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/d8/34/41d83409-b2b4-90b9-fe95-c58956fe6b2b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2016-09-30",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 67,
+      "id": "6443694425",
+      "name": "SGI M(SGI서울보증)",
+      "developer": "SGI서울보증",
+      "url": "https://apps.apple.com/kr/app/sgi-m-sgi%EC%84%9C%EC%9A%B8%EB%B3%B4%EC%A6%9D/id6443694425?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/bb/46/03bb4641-e0c4-faeb-2225-0f4ecf2c51e3/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "release_date": "2022-12-31",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 68,
+      "id": "6767481611",
+      "name": "노란우산, 사장님의 내일을 비추는 든든한 희망자산",
+      "developer": "중소기업중앙회",
+      "url": "https://apps.apple.com/kr/app/%EB%85%B8%EB%9E%80%EC%9A%B0%EC%82%B0-%EC%82%AC%EC%9E%A5%EB%8B%98%EC%9D%98-%EB%82%B4%EC%9D%BC%EC%9D%84-%EB%B9%84%EC%B6%94%EB%8A%94-%EB%93%A0%EB%93%A0%ED%95%9C-%ED%9D%AC%EB%A7%9D%EC%9E%90%EC%82%B0/id6767481611?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/a9/1e/b1a91ea0-301d-b052-d433-2a447e31bc95/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2026-08-06",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 69,
+      "id": "1478216021",
+      "name": "신용회복위원회",
+      "developer": "신용회복위원회",
+      "url": "https://apps.apple.com/kr/app/%EC%8B%A0%EC%9A%A9%ED%9A%8C%EB%B3%B5%EC%9C%84%EC%9B%90%ED%9A%8C/id1478216021?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/80/c3/d680c36e-02dc-e4d6-2a0c-08e228cd6273/AppIcon-1x_U007emarketing-0-6-0-sRGB-85-220-0.png/100x100bb.png",
+      "release_date": "2019-10-20",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 70,
+      "id": "674985235",
+      "name": "스마트주택금융",
+      "developer": "Korea Housing Finance Corporation",
+      "url": "https://apps.apple.com/kr/app/%EC%8A%A4%EB%A7%88%ED%8A%B8%EC%A3%BC%ED%83%9D%EA%B8%88%EC%9C%B5/id674985235?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/4e/c4/fe4ec440-233c-7bd1-5413-4eac0b8734c2/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "release_date": "2013-07-24",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 71,
+      "id": "350742701",
+      "name": "KB M-able - KB증권의 대표 MTS",
+      "developer": "KB Securities Co., Ltd.",
+      "url": "https://apps.apple.com/kr/app/kb-m-able-kb%EC%A6%9D%EA%B6%8C%EC%9D%98-%EB%8C%80%ED%91%9C-mts/id350742701?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/ef/33/32ef335a-adbe-0d8e-6a49-906e09d633b9/AppIcon-0-0-1x_U007ephone-0-6-0-85-220.png/100x100bb.png",
+      "release_date": "2010-01-21",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 72,
+      "id": "6479675842",
+      "name": "서울Pay+ (서울페이,서울페이플러스,서울사랑상품권)",
+      "developer": "비즈플레이(주)",
+      "url": "https://apps.apple.com/kr/app/%EC%84%9C%EC%9A%B8pay-%EC%84%9C%EC%9A%B8%ED%8E%98%EC%9D%B4-%EC%84%9C%EC%9A%B8%ED%8E%98%EC%9D%B4%ED%94%8C%EB%9F%AC%EC%8A%A4-%EC%84%9C%EC%9A%B8%EC%82%AC%EB%9E%91%EC%83%81%ED%92%88%EA%B6%8C/id6479675842?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/24/a3/4124a301-c8ec-636a-58d3-4ec5654bab72/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2024-04-21",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 73,
+      "id": "6446927821",
+      "name": "라이나생명 모바일",
+      "developer": "LINA Life Insurance of Korea",
+      "url": "https://apps.apple.com/kr/app/%EB%9D%BC%EC%9D%B4%EB%82%98%EC%83%9D%EB%AA%85-%EB%AA%A8%EB%B0%94%EC%9D%BC/id6446927821?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/61/31/b46131d5-93f9-b695-d0ed-8f629f84b4a9/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.png",
+      "release_date": "2023-06-15",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 74,
+      "id": "840637440",
+      "name": "교보 라플레이",
+      "developer": "KYOBO LIFEPLANET LIFE INSURANCE COMPANY",
+      "url": "https://apps.apple.com/kr/app/%EA%B5%90%EB%B3%B4-%EB%9D%BC%ED%94%8C%EB%A0%88%EC%9D%B4/id840637440?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/e3/09/6be30946-dc71-3bc6-d52a-d1e2dec8bc81/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2014-04-02",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 75,
+      "id": "1642268866",
+      "name": "교보생명 - 오늘도 교보로부터",
+      "developer": "Kyobo Life Insurance Co.,LTD.",
+      "url": "https://apps.apple.com/kr/app/%EA%B5%90%EB%B3%B4%EC%83%9D%EB%AA%85-%EC%98%A4%EB%8A%98%EB%8F%84-%EA%B5%90%EB%B3%B4%EB%A1%9C%EB%B6%80%ED%84%B0/id1642268866?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/6b/24/586b24be-5ae3-7d7c-cc7f-ca8c4ace6e28/AppIcon-1x_U007ephone-0-11-0-85-220-0.png/100x100bb.png",
+      "release_date": "2022-09-17",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 76,
+      "id": "283646709",
+      "name": "PayPal",
+      "developer": "PayPal, Inc.",
+      "url": "https://apps.apple.com/kr/app/paypal/id283646709?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/29/14/2e2914a1-2f28-a62d-4583-09cfc55feaf7/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/100x100bb.png",
+      "release_date": "2019-02-03",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 77,
+      "id": "369502181",
+      "name": "현대카드 M몰",
+      "developer": "HyundaiCard Co., Ltd.",
+      "url": "https://apps.apple.com/kr/app/%ED%98%84%EB%8C%80%EC%B9%B4%EB%93%9C-m%EB%AA%B0/id369502181?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/f7/c3/dff7c36c-e1fb-4b09-2b0b-73792ed50922/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+      "release_date": "2010-04-29",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 78,
+      "id": "1195804784",
+      "name": "뱅크샐러드",
+      "developer": "Banksalad Co., Ltd.",
+      "url": "https://apps.apple.com/kr/app/%EB%B1%85%ED%81%AC%EC%83%90%EB%9F%AC%EB%93%9C/id1195804784?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/0e/0e/0c0e0e49-92de-60c4-4ec0-2db0936144bf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2017-03-29",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 79,
+      "id": "1156875272",
+      "name": "Suica",
+      "developer": "East Japan Railway Company",
+      "url": "https://apps.apple.com/kr/app/suica/id1156875272?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/d4/c6/b1d4c64f-23d2-7a55-e1c0-ad009d74af40/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "release_date": "2016-10-23",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 80,
+      "id": "1229985989",
+      "name": "수협 파트너뱅크 개인",
+      "developer": "Suhyup Bank",
+      "url": "https://apps.apple.com/kr/app/%EC%88%98%ED%98%91-%ED%8C%8C%ED%8A%B8%EB%84%88%EB%B1%85%ED%81%AC-%EA%B0%9C%EC%9D%B8/id1229985989?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/a5/f5/40a5f539-761b-4a51-cc60-97cbc231e7aa/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+      "release_date": "2017-05-08",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 81,
+      "id": "1505492952",
+      "name": "Octopus for Tourists",
+      "developer": "Octopus Cards",
+      "url": "https://apps.apple.com/kr/app/octopus-for-tourists/id1505492952?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/fa/8d/d0fa8ddb-6b34-63ad-ca22-0ff936ed49e2/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "release_date": "2020-07-30",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 82,
+      "id": "1489151487",
+      "name": "PASMO（パスモ）",
+      "developer": "株式会社パスモ",
+      "url": "https://apps.apple.com/kr/app/pasmo-%E3%83%91%E3%82%B9%E3%83%A2/id1489151487?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/3f/31/c23f3135-5577-5f7b-be2a-af56afcd6aa0/AppIcon-0-0-1x_U007ephone-0-6-0-85-220.png/100x100bb.png",
+      "release_date": "2020-10-05",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 83,
+      "id": "1445541058",
+      "name": "서울시 세금납부 - 서울시 STAX",
+      "developer": "SHINHAN BANK",
+      "url": "https://apps.apple.com/kr/app/%EC%84%9C%EC%9A%B8%EC%8B%9C-%EC%84%B8%EA%B8%88%EB%82%A9%EB%B6%80-%EC%84%9C%EC%9A%B8%EC%8B%9C-stax/id1445541058?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9a/63/80/9a63803a-93f4-cd05-dc04-59560b98c656/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2019-01-01",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 84,
+      "id": "1039745756",
+      "name": "흥국화재",
+      "developer": "흥국화재해상보험㈜",
+      "url": "https://apps.apple.com/kr/app/%ED%9D%A5%EA%B5%AD%ED%99%94%EC%9E%AC/id1039745756?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/10/a5/3110a564-6c09-d4e3-d608-26b016ee649e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "release_date": "2015-10-18",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 85,
+      "id": "1608440499",
+      "name": "퍼플 Purple GLN - 해외여행 QR결제",
+      "developer": "GLN International",
+      "url": "https://apps.apple.com/kr/app/%ED%8D%BC%ED%94%8C-purple-gln-%ED%95%B4%EC%99%B8%EC%97%AC%ED%96%89-qr%EA%B2%B0%EC%A0%9C/id1608440499?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/4e/3b/504e3bd2-315b-e775-579d-431a63f8eb41/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+      "release_date": "2023-06-12",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 86,
+      "id": "6443788309",
+      "name": "제주은행 JBANK",
+      "developer": "Jeju Bank",
+      "url": "https://apps.apple.com/kr/app/%EC%A0%9C%EC%A3%BC%EC%9D%80%ED%96%89-jbank/id6443788309?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/a5/84/34a58425-a5a2-bd23-deff-a6dc53155138/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "release_date": "2023-05-16",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 87,
+      "id": "660616512",
+      "name": "KB스타기업뱅킹",
+      "developer": "Kookmin Bank Co., Ltd.",
+      "url": "https://apps.apple.com/kr/app/kb%EC%8A%A4%ED%83%80%EA%B8%B0%EC%97%85%EB%B1%85%ED%82%B9/id660616512?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/d0/43/a4d04355-2786-81ee-352d-68f4add20808/AppIcon-0-0-1x_U007epad-0-7-0-85-220.png/100x100bb.png",
+      "release_date": "2013-06-22",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 88,
+      "id": "1576149106",
+      "name": "광주 와뱅크",
+      "developer": "The Kwangju Bank, Ltd.",
+      "url": "https://apps.apple.com/kr/app/%EA%B4%91%EC%A3%BC-%EC%99%80%EB%B1%85%ED%81%AC/id1576149106?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/10/8b/f9108bea-28b3-7e21-9acb-1918d1cb4c95/AppIcon-1x_U007ephone-0-1-0-85-220-0.png/100x100bb.png",
+      "release_date": "2021-10-06",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 89,
+      "id": "1344407760",
+      "name": "한패스(hanpass) - 해외송금",
+      "developer": "HANPASS",
+      "url": "https://apps.apple.com/kr/app/%ED%95%9C%ED%8C%A8%EC%8A%A4-hanpass-%ED%95%B4%EC%99%B8%EC%86%A1%EA%B8%88/id1344407760?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e9/c7/1a/e9c71ab4-c2b9-3805-3764-762d44e38f19/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "release_date": "2018-02-07",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 90,
+      "id": "1265054195",
+      "name": "현대해상 다이렉트 공식 APP",
+      "developer": "현대해상 화재보험",
+      "url": "https://apps.apple.com/kr/app/%ED%98%84%EB%8C%80%ED%95%B4%EC%83%81-%EB%8B%A4%EC%9D%B4%EB%A0%89%ED%8A%B8-%EA%B3%B5%EC%8B%9D-app/id1265054195?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/a8/6c/d1a86c07-8b75-2004-b8e2-cc445e2b1555/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "release_date": "2017-07-31",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 91,
+      "id": "1611664001",
+      "name": "부산 동백전",
+      "developer": "Busan Bank",
+      "url": "https://apps.apple.com/kr/app/%EB%B6%80%EC%82%B0-%EB%8F%99%EB%B0%B1%EC%A0%84/id1611664001?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/9f/6b/089f6ba0-c515-16ee-0d00-970421752b04/AppIcon-1x_U007ephone-0-1-0-sRGB-85-220-0.png/100x100bb.png",
+      "release_date": "2022-03-25",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 92,
+      "id": "1256371195",
+      "name": "업비트 - 국가대표 디지털 자산 거래소",
+      "developer": "Dunamu",
+      "url": "https://apps.apple.com/kr/app/%EC%97%85%EB%B9%84%ED%8A%B8-%EA%B5%AD%EA%B0%80%EB%8C%80%ED%91%9C-%EB%94%94%EC%A7%80%ED%84%B8-%EC%9E%90%EC%82%B0-%EA%B1%B0%EB%9E%98%EC%86%8C/id1256371195?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/f8/d7/54f8d73b-6161-e9f8-2bfe-8a8e77bf8697/appicon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2017-10-23",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 93,
+      "id": "1633013098",
+      "name": "안심전세",
+      "developer": "주택도시보증공사",
+      "url": "https://apps.apple.com/kr/app/%EC%95%88%EC%8B%AC%EC%A0%84%EC%84%B8/id1633013098?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/a4/f5/4ca4f59c-4f12-9494-0a33-e000d27c0a32/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/100x100bb.png",
+      "release_date": "2022-08-23",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 94,
+      "id": "1547903285",
+      "name": "전북은행 - 쏙뱅크",
+      "developer": "JEONBUK BANK",
+      "url": "https://apps.apple.com/kr/app/%EC%A0%84%EB%B6%81%EC%9D%80%ED%96%89-%EC%8F%99%EB%B1%85%ED%81%AC/id1547903285?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/34/a7/5b34a7e8-f90d-b5fb-f087-1055ba7a6428/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "release_date": "2021-10-11",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 95,
+      "id": "431560955",
+      "name": "신한 SOL라이프 - 신한라이프 대표플랫폼",
+      "developer": "shinhanlife",
+      "url": "https://apps.apple.com/kr/app/%EC%8B%A0%ED%95%9C-sol%EB%9D%BC%EC%9D%B4%ED%94%84-%EC%8B%A0%ED%95%9C%EB%9D%BC%EC%9D%B4%ED%94%84-%EB%8C%80%ED%91%9C%ED%94%8C%EB%9E%AB%ED%8F%BC/id431560955?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/01/46/9001465d-826f-23ee-3e2c-0b05d71469af/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2011-04-17",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 96,
+      "id": "554920991",
+      "name": "우체국뱅킹",
+      "developer": "ePost",
+      "url": "https://apps.apple.com/kr/app/%EC%9A%B0%EC%B2%B4%EA%B5%AD%EB%B1%85%ED%82%B9/id554920991?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/88/de/04/88de0402-8d1a-6b8e-45e4-7fa7c9794891/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2012-09-19",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 97,
+      "id": "678852685",
+      "name": "BNK경남은행 모바일뱅킹",
+      "developer": "KYONGNAMBANK",
+      "url": "https://apps.apple.com/kr/app/bnk%EA%B2%BD%EB%82%A8%EC%9D%80%ED%96%89-%EB%AA%A8%EB%B0%94%EC%9D%BC%EB%B1%85%ED%82%B9/id678852685?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/a4/8c/eda48cd4-7bcc-3a50-10f5-a79c6dbb554c/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/100x100bb.png",
+      "release_date": "2013-08-18",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 98,
+      "id": "1126278978",
+      "name": "우리WON멤버스",
+      "developer": "WOORICARD",
+      "url": "https://apps.apple.com/kr/app/%EC%9A%B0%EB%A6%ACwon%EB%A9%A4%EB%B2%84%EC%8A%A4/id1126278978?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6d/b8/42/6db84213-8b65-1189-4d41-e2ac0ac802cd/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "release_date": "2016-07-06",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 99,
+      "id": "1584600717",
+      "name": "삼쩜삼 - 세금/병원비 환급, 정부 혜택, 앱테크",
+      "developer": "자비스앤빌런즈",
+      "url": "https://apps.apple.com/kr/app/%EC%82%BC%EC%A9%9C%EC%82%BC-%EC%84%B8%EA%B8%88-%EB%B3%91%EC%9B%90%EB%B9%84-%ED%99%98%EA%B8%89-%EC%A0%95%EB%B6%80-%ED%98%9C%ED%83%9D-%EC%95%B1%ED%85%8C%ED%81%AC/id1584600717?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/a5/93/c1a5939b-8fd5-cbf4-b121-1f9cbb8e1431/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "release_date": "2022-02-24",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    },
+    {
+      "rank": 100,
+      "id": "1451774088",
+      "name": "경기지역화폐",
+      "developer": "KONA I CO., LTD",
+      "url": "https://apps.apple.com/kr/app/%EA%B2%BD%EA%B8%B0%EC%A7%80%EC%97%AD%ED%99%94%ED%8F%90/id1451774088?uo=2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/08/62/c9/0862c984-eb16-9e53-e4ea-3294b9c4d1e6/Ggcard-AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "release_date": "2019-03-30",
+      "genres": [
+        {
+          "id": "6015",
+          "name": "금융",
+          "url": "https://apps.apple.com/kr/genre/ios-%EA%B8%88%EC%9C%B5/id6015?uo=2"
+        }
+      ]
+    }
+  ]
+}
